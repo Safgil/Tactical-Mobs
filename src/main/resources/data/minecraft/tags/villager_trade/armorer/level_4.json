@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:armorer/4_1",
+    "tacticalmobs:armorer/4_2",
+    "tacticalmobs:armorer/4_3",
+    "tacticalmobs:armorer/4_4",
+    "tacticalmobs:armorer/4_miner_helm"
+  ]
+}

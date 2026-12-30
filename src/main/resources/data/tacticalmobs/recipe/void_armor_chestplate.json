@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_chestplate",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "minecraft:crying_obsidian",
+    "minecraft:crying_obsidian",
+    "minecraft:crying_obsidian"
+  ],
+  "result": {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "void_armor_chestplate"
+      },
+      "minecraft:custom_name": {
+        "translate": "Нагрудник пустоты",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Меньше отбрасывания",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: вытаскивает из пустоты (5 мин); удар подбрасывает (6 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:void_armor_chestplate",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tacticalmobs:void_armor"
+      }
+    }
+  }
+}

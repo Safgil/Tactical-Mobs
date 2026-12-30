@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:volley_crossbow",
+    "minecraft:tnt",
+    "minecraft:tnt",
+    "minecraft:blaze_powder",
+    "minecraft:blaze_powder",
+    "minecraft:firework_rocket",
+    "minecraft:firework_rocket",
+    "minecraft:firework_rocket"
+  ],
+  "result": {
+    "id": "minecraft:crossbow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "burst_crossbow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Разрывной арбалет",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Болт ранит всех вокруг цели",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

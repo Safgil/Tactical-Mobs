@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tacticalmobs:void_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tacticalmobs:void_armor"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "tacticalmobs:void_armor"
+      }
+    ]
+  }
+}

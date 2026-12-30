@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "minecraft:soul_lantern",
+    "minecraft:soul_soil",
+    "minecraft:soul_soil",
+    "minecraft:wither_skeleton_skull"
+  ],
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "soul_reaver"
+      },
+      "minecraft:custom_name": {
+        "translate": "Душекрад",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Копит души, волна",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:soul_reaver"
+    }
+  }
+}

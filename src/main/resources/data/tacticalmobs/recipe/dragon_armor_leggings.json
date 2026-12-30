@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_leggings",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod"
+  ],
+  "result": {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "dragon_armor_leggings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи дракона",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "-15%% урона от огня",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: присядь — огненное кольцо (15 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:dragon_armor_leggings",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tacticalmobs:dragon_armor"
+      }
+    }
+  }
+}

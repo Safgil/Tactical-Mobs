@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:fletcher/2_1",
+    "tacticalmobs:fletcher/2_2",
+    "tacticalmobs:fletcher/2_3",
+    "tacticalmobs:fletcher/2_4"
+  ]
+}

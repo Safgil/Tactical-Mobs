@@ -1,0 +1,32 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 40
+  },
+  "gives": {
+    "id": "minecraft:amethyst_shard",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "blink_fang"
+      },
+      "minecraft:custom_name": {
+        "translate": "Клык пустоты",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: рывок вперёд на 12 блоков, 8 с",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "xp": 30
+}

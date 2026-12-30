@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:water_bucket",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:nautilus_shell",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "endless_flask"
+      },
+      "minecraft:custom_name": {
+        "translate": "Бесконечная фляга",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Вода без конца",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:endless_flask",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

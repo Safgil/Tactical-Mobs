@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_shovel",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:ember_ruby",
+    "minecraft:dripstone_block",
+    "minecraft:dripstone_block",
+    "minecraft:dripstone_block",
+    "minecraft:tnt"
+  ],
+  "result": {
+    "id": "minecraft:diamond_shovel",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "earthquake_shovel"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лопата землетрясения",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ударная волна",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:earthquake_shovel"
+    }
+  }
+}

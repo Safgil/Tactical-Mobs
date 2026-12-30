@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:jumper_boots",
+    "minecraft:golden_boots",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "minecraft:copper_block",
+    "minecraft:copper_block",
+    "minecraft:wind_charge"
+  ],
+  "result": {
+    "id": "minecraft:golden_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "thunderstep_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапоги громохода",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Волна при приземлении",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:thunderstep_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tacticalmobs:thunderstep_boots",
+        "equip_sound": "minecraft:item.armor.equip_gold"
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

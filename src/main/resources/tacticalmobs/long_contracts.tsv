@@ -1,0 +1,215 @@
+s000	3	Чистка у старого моста	BOW|any|36|Убить из лука или арбалета;KILL|any|84|Убить враждебных мобов
+s001	3	Чистка на болотах	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|36|Убить зомби;DELIVER|minecraft:string|16|Сдать нити
+s002	3	Чистка в тёмном лесу	KILL|minecraft:enderman|7|Убить эндерменов;DELIVER|minecraft:spider_eye|8|Сдать паучьи глаза
+s003	3	Чистка у мельницы	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|36|Убить скелетов;KILL|minecraft:creeper|12|Убить криперов
+s004	3	Чистка в предгорьях	DELIVER|minecraft:cobblestone|154|Сдать булыжник;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|36|Убить скелетов
+s005	3	Чистка на солончаках	KILL|minecraft:creeper|15|Убить криперов;DELIVER|minecraft:rotten_flesh|32|Сдать гнилую плоть
+s006	3	Чистка у заброшенной шахты	KILL|any|70|Убить враждебных мобов;NIGHT|any|2|Пережить ночей
+s007	3	Чистка за рекой	BOW|any|36|Убить из лука или арбалета;DELIVER|minecraft:bread|16|Сдать хлеб
+s008	3	Чистка у погоста	NIGHT|any|2|Пережить ночей;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|54|Убить зомби
+s009	3	Чистка на дальнем тракте	KILL|minecraft:spider,minecraft:cave_spider|25|Убить пауков;DELIVER|minecraft:cobblestone|192|Сдать булыжник
+s010	3	Облава у старого моста	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби;DELIVER|minecraft:coal|38|Сдать уголь
+s011	3	Облава на болотах	BOW|any|30|Убить из лука или арбалета;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Убить скелетов
+s012	3	Облава в тёмном лесу	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Застрелить скелетов;DELIVER|minecraft:rotten_flesh|26|Сдать гнилую плоть
+s013	3	Облава у мельницы	KILL|minecraft:enderman|7|Убить эндерменов;DELIVER|minecraft:rotten_flesh|32|Сдать гнилую плоть
+s014	3	Облава в предгорьях	KILL|any|70|Убить враждебных мобов;DELIVER|minecraft:arrow|32|Сдать стрелы
+s015	3	Облава на солончаках	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|20|Застрелить скелетов;DELIVER|minecraft:iron_ingot|13|Сдать железные слитки
+s016	3	Облава у заброшенной шахты	DELIVER|minecraft:bread|19|Сдать хлеб;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|20|Застрелить скелетов
+s017	3	Облава за рекой	KILL|minecraft:creeper|15|Убить криперов;DELIVER|minecraft:bread|16|Сдать хлеб
+s018	3	Облава у погоста	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|20|Застрелить скелетов;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|54|Убить зомби
+s019	3	Облава на дальнем тракте	KILL|minecraft:creeper|15|Убить криперов;KILL|any|70|Убить враждебных мобов
+s020	3	Дозор у старого моста	KILL|minecraft:creeper|18|Убить криперов;DELIVER|minecraft:coal|32|Сдать уголь
+s021	3	Дозор на болотах	DELIVER|minecraft:gunpowder|12|Сдать порох;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Застрелить скелетов
+s022	3	Дозор в тёмном лесу	DELIVER|minecraft:rotten_flesh|38|Сдать гнилую плоть;BOW|any|30|Убить из лука или арбалета
+s023	3	Дозор у мельницы	KILL|minecraft:creeper|15|Убить криперов;KILL|minecraft:spider,minecraft:cave_spider|25|Убить пауков
+s024	3	Дозор в предгорьях	DELIVER|minecraft:bread|16|Сдать хлеб;KILL|any|70|Убить враждебных мобов
+s025	3	Дозор на солончаках	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|36|Убить зомби;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|30|Убить скелетов
+s026	3	Дозор у заброшенной шахты	DELIVER|minecraft:coal|26|Сдать уголь;KILL|any|56|Убить враждебных мобов
+s027	3	Дозор за рекой	DELIVER|minecraft:arrow|32|Сдать стрелы;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|36|Убить скелетов
+s028	3	Дозор у погоста	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби;WALK|-|2500|Пройти пешком, блоков
+s029	3	Дозор на дальнем тракте	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|16|Застрелить скелетов;DELIVER|minecraft:cobblestone|154|Сдать булыжник
+s030	3	Поставка у старого моста	KILL|minecraft:enderman|5|Убить эндерменов;DELIVER|minecraft:bread|19|Сдать хлеб
+s031	3	Поставка на болотах	KILL|any|84|Убить враждебных мобов;DELIVER|minecraft:string|24|Сдать нити
+s032	3	Поставка в тёмном лесу	DELIVER|minecraft:iron_ingot|16|Сдать железные слитки;BOW|any|30|Убить из лука или арбалета
+s033	3	Поставка у мельницы	DELIVER|minecraft:bone|24|Сдать кости;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Убить скелетов
+s034	3	Поставка в предгорьях	KILL|minecraft:spider,minecraft:cave_spider|20|Убить пауков;KILL|any|56|Убить враждебных мобов
+s035	3	Поставка на солончаках	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|20|Застрелить скелетов;KILL|any|70|Убить враждебных мобов
+s036	3	Поставка у заброшенной шахты	KILL|minecraft:spider,minecraft:cave_spider|20|Убить пауков;DELIVER|minecraft:bone|29|Сдать кости
+s037	3	Поставка за рекой	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|30|Убить скелетов;DELIVER|minecraft:coal|32|Сдать уголь
+s038	3	Поставка у погоста	KILL|minecraft:creeper|18|Убить криперов;DELIVER|minecraft:bone|19|Сдать кости
+s039	3	Поставка на дальнем тракте	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|16|Застрелить скелетов;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|36|Убить скелетов
+s040	3	Вылазка у старого моста	DELIVER|minecraft:gunpowder|10|Сдать порох;KILL|minecraft:enderman|7|Убить эндерменов
+s041	3	Вылазка на болотах	KILL|minecraft:creeper|15|Убить криперов;NIGHT|any|2|Пережить ночей
+s042	3	Вылазка в тёмном лесу	DELIVER|minecraft:cobblestone|192|Сдать булыжник;BOW|any|30|Убить из лука или арбалета
+s043	3	Вылазка у мельницы	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|54|Убить зомби;KILL|minecraft:enderman|5|Убить эндерменов
+s044	3	Вылазка в предгорьях	KILL|minecraft:creeper|12|Убить криперов;DELIVER|minecraft:arrow|26|Сдать стрелы
+s045	3	Вылазка на солончаках	DELIVER|minecraft:iron_ingot|16|Сдать железные слитки;KILL|minecraft:creeper|15|Убить криперов
+s046	3	Вылазка у заброшенной шахты	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|20|Застрелить скелетов;WALK|-|2000|Пройти пешком, блоков
+s047	3	Вылазка за рекой	DELIVER|minecraft:spider_eye|10|Сдать паучьи глаза;KILL|any|84|Убить враждебных мобов
+s048	3	Вылазка у погоста	DELIVER|minecraft:bone|24|Сдать кости;BOW|any|30|Убить из лука или арбалета
+s049	3	Вылазка на дальнем тракте	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|30|Убить скелетов;DELIVER|minecraft:gunpowder|12|Сдать порох
+s050	3	Заказ у старого моста	KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков;DELIVER|minecraft:rotten_flesh|32|Сдать гнилую плоть
+s051	3	Заказ на болотах	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби;DELIVER|minecraft:arrow|26|Сдать стрелы
+s052	3	Заказ в тёмном лесу	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Убить скелетов;DELIVER|minecraft:bread|19|Сдать хлеб
+s053	3	Заказ у мельницы	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|36|Убить скелетов;KILL|any|70|Убить враждебных мобов
+s054	3	Заказ в предгорьях	WALK|-|2500|Пройти пешком, блоков;KILL|minecraft:spider,minecraft:cave_spider|25|Убить пауков
+s055	3	Заказ на солончаках	DELIVER|minecraft:gunpowder|12|Сдать порох;BOW|any|30|Убить из лука или арбалета
+s056	3	Заказ у заброшенной шахты	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Застрелить скелетов;KILL|minecraft:creeper|18|Убить криперов
+s057	3	Заказ за рекой	DELIVER|minecraft:bone|24|Сдать кости;KILL|any|70|Убить враждебных мобов
+s058	3	Заказ у погоста	DELIVER|minecraft:rotten_flesh|26|Сдать гнилую плоть;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|30|Убить скелетов
+s059	3	Заказ на дальнем тракте	KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков;BOW|any|30|Убить из лука или арбалета
+s060	3	Оборона у старого моста	KILL|minecraft:enderman|6|Убить эндерменов;DELIVER|minecraft:arrow|26|Сдать стрелы
+s061	3	Оборона на болотах	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|16|Застрелить скелетов;DELIVER|minecraft:bone|24|Сдать кости
+s062	3	Оборона в тёмном лесу	BOW|any|30|Убить из лука или арбалета;WALK|-|2500|Пройти пешком, блоков
+s063	3	Оборона у мельницы	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби;DELIVER|minecraft:rotten_flesh|26|Сдать гнилую плоть
+s064	3	Оборона в предгорьях	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|30|Убить скелетов;DELIVER|minecraft:spider_eye|8|Сдать паучьи глаза
+s065	3	Оборона на солончаках	KILL|any|70|Убить враждебных мобов;DELIVER|minecraft:rotten_flesh|26|Сдать гнилую плоть
+s066	3	Оборона у заброшенной шахты	KILL|minecraft:enderman|5|Убить эндерменов;DELIVER|minecraft:cobblestone|230|Сдать булыжник
+s067	3	Оборона за рекой	KILL|any|70|Убить враждебных мобов;DELIVER|minecraft:gunpowder|14|Сдать порох
+s068	3	Оборона у погоста	KILL|any|84|Убить враждебных мобов;DELIVER|minecraft:cobblestone|154|Сдать булыжник
+s069	3	Оборона на дальнем тракте	DELIVER|minecraft:arrow|38|Сдать стрелы;KILL|minecraft:spider,minecraft:cave_spider|25|Убить пауков
+s070	3	Разведка у старого моста	DELIVER|minecraft:bread|16|Сдать хлеб;KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков
+s071	3	Разведка на болотах	KILL|minecraft:enderman|6|Убить эндерменов;DELIVER|minecraft:coal|32|Сдать уголь
+s072	3	Разведка в тёмном лесу	NIGHT|any|2|Пережить ночей;KILL|minecraft:enderman|7|Убить эндерменов
+s073	3	Разведка у мельницы	WALK|-|2500|Пройти пешком, блоков;KILL|minecraft:creeper|18|Убить криперов
+s074	3	Разведка в предгорьях	DELIVER|minecraft:string|24|Сдать нити;KILL|minecraft:enderman|6|Убить эндерменов
+s075	3	Разведка на солончаках	DELIVER|minecraft:spider_eye|6|Сдать паучьи глаза;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Застрелить скелетов
+s076	3	Разведка у заброшенной шахты	KILL|any|56|Убить враждебных мобов;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби
+s077	3	Разведка за рекой	BOW|any|24|Убить из лука или арбалета;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|20|Застрелить скелетов
+s078	3	Разведка у погоста	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|30|Убить скелетов;KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков
+s079	3	Разведка на дальнем тракте	KILL|minecraft:enderman|7|Убить эндерменов;KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков
+s080	3	Расплата у старого моста	DELIVER|minecraft:bone|24|Сдать кости;KILL|minecraft:enderman|7|Убить эндерменов
+s081	3	Расплата на болотах	DELIVER|minecraft:spider_eye|10|Сдать паучьи глаза;KILL|minecraft:creeper|18|Убить криперов
+s082	3	Расплата в тёмном лесу	DELIVER|minecraft:coal|26|Сдать уголь;BOW|any|36|Убить из лука или арбалета
+s083	3	Расплата у мельницы	DELIVER|minecraft:string|24|Сдать нити;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Убить скелетов
+s084	3	Расплата в предгорьях	KILL|minecraft:spider,minecraft:cave_spider|25|Убить пауков;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|24|Застрелить скелетов
+s085	3	Расплата на солончаках	KILL|minecraft:enderman|6|Убить эндерменов;WALK|-|2000|Пройти пешком, блоков
+s086	3	Расплата у заброшенной шахты	WALK|-|2500|Пройти пешком, блоков;KILL|any|56|Убить враждебных мобов
+s087	3	Расплата за рекой	DELIVER|minecraft:arrow|32|Сдать стрелы;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|16|Застрелить скелетов
+s088	3	Расплата у погоста	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби;DELIVER|minecraft:cobblestone|230|Сдать булыжник
+s089	3	Расплата на дальнем тракте	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|45|Убить зомби;DELIVER|minecraft:iron_ingot|13|Сдать железные слитки
+s090	3	Поход у старого моста	KILL|minecraft:enderman|6|Убить эндерменов;DELIVER|minecraft:iron_ingot|13|Сдать железные слитки
+s091	3	Поход на болотах	BOW|any|30|Убить из лука или арбалета;NIGHT|any|2|Пережить ночей
+s092	3	Поход в тёмном лесу	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|54|Убить зомби;KILL|minecraft:creeper|15|Убить криперов
+s093	3	Поход у мельницы	KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков;NIGHT|any|2|Пережить ночей
+s094	3	Поход в предгорьях	DELIVER|minecraft:spider_eye|10|Сдать паучьи глаза;KILL|minecraft:spider,minecraft:cave_spider|30|Убить пауков
+s095	3	Поход на солончаках	DELIVER|minecraft:gunpowder|12|Сдать порох;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|54|Убить зомби
+s096	3	Поход у заброшенной шахты	KILL|minecraft:spider,minecraft:cave_spider|25|Убить пауков;DELIVER|minecraft:gunpowder|12|Сдать порох
+s097	3	Поход за рекой	BOW|any|30|Убить из лука или арбалета;DELIVER|minecraft:string|20|Сдать нити
+s098	3	Поход у погоста	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|54|Убить зомби;DELIVER|minecraft:spider_eye|8|Сдать паучьи глаза
+s099	3	Поход на дальнем тракте	DELIVER|minecraft:iron_ingot|16|Сдать железные слитки;KILL|any|56|Убить враждебных мобов
+w000	7	Кампания у старого моста	WALK|-|6400|Пройти пешком, блоков;DELIVER|minecraft:string|77|Сдать нити;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов
+w001	7	Кампания на болотах	DELIVER|minecraft:coal|154|Сдать уголь;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби;DELIVER|minecraft:bone|86|Сдать кости
+w002	7	Кампания в тёмном лесу	DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Застрелить скелетов
+w003	7	Кампания у мельницы	BOW|any|80|Убить из лука или арбалета;WALK|-|8000|Пройти пешком, блоков;NIGHT|any|4|Пережить ночей
+w004	7	Кампания в предгорьях	BOW|any|100|Убить из лука или арбалета;NIGHT|any|4|Пережить ночей;DELIVER|minecraft:coal|128|Сдать уголь
+w005	7	Кампания на солончаках	KILL|minecraft:enderman|24|Убить эндерменов;KILL|any|264|Убить враждебных мобов;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Убить скелетов
+w006	7	Кампания у заброшенной шахты	KILL|any|220|Убить враждебных мобов;DELIVER|minecraft:iron_ingot|48|Сдать железные слитки;DELIVER|minecraft:gunpowder|40|Сдать порох
+w007	7	Кампания за рекой	DELIVER|minecraft:iron_ingot|58|Сдать железные слитки;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|120|Убить зомби;KILL|minecraft:enderman|20|Убить эндерменов
+w008	7	Кампания у погоста	DELIVER|minecraft:gunpowder|48|Сдать порох;DELIVER|minecraft:rotten_flesh|115|Сдать гнилую плоть;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|108|Убить скелетов
+w009	7	Кампания на дальнем тракте	KILL|minecraft:creeper|40|Убить криперов;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов
+w010	7	Неделя охоты у старого моста	DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть;DELIVER|minecraft:gunpowder|40|Сдать порох;KILL|minecraft:enderman|24|Убить эндерменов
+w011	7	Неделя охоты на болотах	DELIVER|minecraft:cobblestone|768|Сдать булыжник;DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть;KILL|minecraft:enderman|20|Убить эндерменов
+w012	7	Неделя охоты в тёмном лесу	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:bread|48|Сдать хлеб;DELIVER|minecraft:coal|128|Сдать уголь
+w013	7	Неделя охоты у мельницы	KILL|minecraft:enderman|20|Убить эндерменов;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;DELIVER|minecraft:bone|86|Сдать кости
+w014	7	Неделя охоты в предгорьях	BOW|any|100|Убить из лука или арбалета;DELIVER|minecraft:cobblestone|768|Сдать булыжник;DELIVER|minecraft:spider_eye|19|Сдать паучьи глаза
+w015	7	Неделя охоты на солончаках	DELIVER|minecraft:cobblestone|512|Сдать булыжник;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:coal|154|Сдать уголь
+w016	7	Неделя охоты у заброшенной шахты	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Убить скелетов;WALK|-|6400|Пройти пешком, блоков;KILL|any|264|Убить враждебных мобов
+w017	7	Неделя охоты за рекой	KILL|any|176|Убить враждебных мобов;WALK|-|6400|Пройти пешком, блоков;NIGHT|any|3|Пережить ночей
+w018	7	Неделя охоты у погоста	BOW|any|100|Убить из лука или арбалета;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;DELIVER|minecraft:bread|48|Сдать хлеб
+w019	7	Неделя охоты на дальнем тракте	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;DELIVER|minecraft:gunpowder|40|Сдать порох;KILL|minecraft:enderman|20|Убить эндерменов
+w020	7	Великая стража у старого моста	DELIVER|minecraft:iron_ingot|58|Сдать железные слитки;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:arrow|154|Сдать стрелы
+w021	7	Великая стража на болотах	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|120|Убить зомби;KILL|minecraft:creeper|40|Убить криперов;DELIVER|minecraft:cobblestone|640|Сдать булыжник
+w022	7	Великая стража в тёмном лесу	DELIVER|minecraft:arrow|128|Сдать стрелы;BOW|any|80|Убить из лука или арбалета;DELIVER|minecraft:bread|48|Сдать хлеб
+w023	7	Великая стража у мельницы	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Убить скелетов;KILL|minecraft:enderman|20|Убить эндерменов
+w024	7	Великая стража в предгорьях	KILL|minecraft:spider,minecraft:cave_spider|64|Убить пауков;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;DELIVER|minecraft:cobblestone|512|Сдать булыжник
+w025	7	Великая стража на солончаках	WALK|-|6400|Пройти пешком, блоков;DELIVER|minecraft:gunpowder|40|Сдать порох;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Убить скелетов
+w026	7	Великая стража у заброшенной шахты	BOW|any|100|Убить из лука или арбалета;DELIVER|minecraft:bone|86|Сдать кости;KILL|minecraft:creeper|32|Убить криперов
+w027	7	Великая стража за рекой	DELIVER|minecraft:spider_eye|24|Сдать паучьи глаза;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;DELIVER|minecraft:string|64|Сдать нити
+w028	7	Великая стража у погоста	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|108|Убить скелетов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов;DELIVER|minecraft:string|64|Сдать нити
+w029	7	Великая стража на дальнем тракте	DELIVER|minecraft:string|51|Сдать нити;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:arrow|128|Сдать стрелы
+w030	7	Экспедиция у старого моста	DELIVER|minecraft:string|77|Сдать нити;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;KILL|minecraft:creeper|48|Убить криперов
+w031	7	Экспедиция на болотах	WALK|-|6400|Пройти пешком, блоков;KILL|minecraft:enderman|20|Убить эндерменов;BOW|any|80|Убить из лука или арбалета
+w032	7	Экспедиция в тёмном лесу	DELIVER|minecraft:bread|48|Сдать хлеб;DELIVER|minecraft:bone|86|Сдать кости;KILL|any|176|Убить враждебных мобов
+w033	7	Экспедиция у мельницы	KILL|minecraft:enderman|20|Убить эндерменов;NIGHT|any|5|Пережить ночей;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|108|Убить скелетов
+w034	7	Экспедиция в предгорьях	BOW|any|100|Убить из лука или арбалета;DELIVER|minecraft:bone|58|Сдать кости;WALK|-|8000|Пройти пешком, блоков
+w035	7	Экспедиция на солончаках	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|120|Убить зомби;BOW|any|120|Убить из лука или арбалета;DELIVER|minecraft:string|64|Сдать нити
+w036	7	Экспедиция у заброшенной шахты	KILL|minecraft:creeper|48|Убить криперов;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;DELIVER|minecraft:iron_ingot|48|Сдать железные слитки
+w037	7	Экспедиция за рекой	KILL|any|220|Убить враждебных мобов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов;DELIVER|minecraft:arrow|154|Сдать стрелы
+w038	7	Экспедиция у погоста	DELIVER|minecraft:bone|86|Сдать кости;DELIVER|minecraft:spider_eye|29|Сдать паучьи глаза;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби
+w039	7	Экспедиция на дальнем тракте	DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть;KILL|any|220|Убить враждебных мобов;KILL|minecraft:spider,minecraft:cave_spider|64|Убить пауков
+w040	7	Долгая осада у старого моста	KILL|minecraft:enderman|16|Убить эндерменов;DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть;KILL|any|264|Убить враждебных мобов
+w041	7	Долгая осада на болотах	KILL|any|264|Убить враждебных мобов;KILL|minecraft:creeper|32|Убить криперов;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби
+w042	7	Долгая осада в тёмном лесу	DELIVER|minecraft:rotten_flesh|115|Сдать гнилую плоть;DELIVER|minecraft:arrow|128|Сдать стрелы;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби
+w043	7	Долгая осада у мельницы	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов;DELIVER|minecraft:gunpowder|32|Сдать порох;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков
+w044	7	Долгая осада в предгорьях	DELIVER|minecraft:gunpowder|48|Сдать порох;KILL|any|220|Убить враждебных мобов;WALK|-|6400|Пройти пешком, блоков
+w045	7	Долгая осада на солончаках	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов;KILL|minecraft:creeper|40|Убить криперов;BOW|any|100|Убить из лука или арбалета
+w046	7	Долгая осада у заброшенной шахты	DELIVER|minecraft:bread|58|Сдать хлеб;DELIVER|minecraft:coal|128|Сдать уголь;KILL|minecraft:spider,minecraft:cave_spider|96|Убить пауков
+w047	7	Долгая осада за рекой	DELIVER|minecraft:string|51|Сдать нити;KILL|minecraft:creeper|40|Убить криперов;NIGHT|any|4|Пережить ночей
+w048	7	Долгая осада у погоста	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби;WALK|-|9600|Пройти пешком, блоков;BOW|any|80|Убить из лука или арбалета
+w049	7	Долгая осада на дальнем тракте	KILL|minecraft:creeper|48|Убить криперов;DELIVER|minecraft:bone|86|Сдать кости;KILL|any|176|Убить враждебных мобов
+w050	7	Большой заказ у старого моста	DELIVER|minecraft:bone|86|Сдать кости;WALK|-|6400|Пройти пешком, блоков;KILL|any|264|Убить враждебных мобов
+w051	7	Большой заказ на болотах	DELIVER|minecraft:bone|72|Сдать кости;BOW|any|100|Убить из лука или арбалета;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|108|Убить скелетов
+w052	7	Большой заказ в тёмном лесу	KILL|any|264|Убить враждебных мобов;DELIVER|minecraft:bone|86|Сдать кости;BOW|any|100|Убить из лука или арбалета
+w053	7	Большой заказ у мельницы	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|48|Застрелить скелетов;DELIVER|minecraft:string|64|Сдать нити;DELIVER|minecraft:rotten_flesh|115|Сдать гнилую плоть
+w054	7	Большой заказ в предгорьях	KILL|minecraft:enderman|16|Убить эндерменов;DELIVER|minecraft:bone|58|Сдать кости;DELIVER|minecraft:coal|128|Сдать уголь
+w055	7	Большой заказ на солончаках	KILL|minecraft:enderman|16|Убить эндерменов;KILL|any|220|Убить враждебных мобов;DELIVER|minecraft:bone|72|Сдать кости
+w056	7	Большой заказ у заброшенной шахты	DELIVER|minecraft:coal|128|Сдать уголь;DELIVER|minecraft:iron_ingot|58|Сдать железные слитки;KILL|any|264|Убить враждебных мобов
+w057	7	Большой заказ за рекой	KILL|minecraft:creeper|40|Убить криперов;WALK|-|9600|Пройти пешком, блоков;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков
+w058	7	Большой заказ у погоста	WALK|-|8000|Пройти пешком, блоков;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;NIGHT|any|4|Пережить ночей
+w059	7	Большой заказ на дальнем тракте	BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Застрелить скелетов;DELIVER|minecraft:cobblestone|640|Сдать булыжник;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби
+w060	7	Клятва у старого моста	WALK|-|9600|Пройти пешком, блоков;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби
+w061	7	Клятва на болотах	DELIVER|minecraft:arrow|102|Сдать стрелы;DELIVER|minecraft:string|64|Сдать нити;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов
+w062	7	Клятва в тёмном лесу	DELIVER|minecraft:bread|48|Сдать хлеб;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|48|Застрелить скелетов;NIGHT|any|3|Пережить ночей
+w063	7	Клятва у мельницы	KILL|any|220|Убить враждебных мобов;KILL|minecraft:creeper|40|Убить криперов;KILL|minecraft:enderman|24|Убить эндерменов
+w064	7	Клятва в предгорьях	KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:arrow|128|Сдать стрелы;KILL|minecraft:spider,minecraft:cave_spider|64|Убить пауков
+w065	7	Клятва на солончаках	DELIVER|minecraft:cobblestone|768|Сдать булыжник;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;DELIVER|minecraft:coal|154|Сдать уголь
+w066	7	Клятва у заброшенной шахты	BOW|any|120|Убить из лука или арбалета;KILL|minecraft:enderman|20|Убить эндерменов;DELIVER|minecraft:spider_eye|29|Сдать паучьи глаза
+w067	7	Клятва за рекой	DELIVER|minecraft:cobblestone|640|Сдать булыжник;DELIVER|minecraft:iron_ingot|58|Сдать железные слитки;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов
+w068	7	Клятва у погоста	KILL|minecraft:spider,minecraft:cave_spider|64|Убить пауков;BOW|any|120|Убить из лука или арбалета;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Убить скелетов
+w069	7	Клятва на дальнем тракте	DELIVER|minecraft:arrow|128|Сдать стрелы;DELIVER|minecraft:bone|72|Сдать кости;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков
+w070	7	Крестовый поход у старого моста	DELIVER|minecraft:gunpowder|32|Сдать порох;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов
+w071	7	Крестовый поход на болотах	WALK|-|8000|Пройти пешком, блоков;DELIVER|minecraft:coal|154|Сдать уголь;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов
+w072	7	Крестовый поход в тёмном лесу	DELIVER|minecraft:bone|72|Сдать кости;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;NIGHT|any|5|Пережить ночей
+w073	7	Крестовый поход у мельницы	DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть;NIGHT|any|5|Пережить ночей;KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков
+w074	7	Крестовый поход в предгорьях	KILL|minecraft:spider,minecraft:cave_spider|80|Убить пауков;DELIVER|minecraft:arrow|128|Сдать стрелы;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов
+w075	7	Крестовый поход на солончаках	KILL|minecraft:enderman|16|Убить эндерменов;WALK|-|9600|Пройти пешком, блоков;DELIVER|minecraft:cobblestone|640|Сдать булыжник
+w076	7	Крестовый поход у заброшенной шахты	DELIVER|minecraft:iron_ingot|38|Сдать железные слитки;DELIVER|minecraft:coal|128|Сдать уголь;KILL|minecraft:spider,minecraft:cave_spider|96|Убить пауков
+w077	7	Крестовый поход за рекой	KILL|minecraft:creeper|40|Убить криперов;DELIVER|minecraft:iron_ingot|48|Сдать железные слитки;DELIVER|minecraft:cobblestone|640|Сдать булыжник
+w078	7	Крестовый поход у погоста	WALK|-|8000|Пройти пешком, блоков;KILL|minecraft:creeper|32|Убить криперов;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|180|Убить зомби
+w079	7	Крестовый поход на дальнем тракте	DELIVER|minecraft:cobblestone|512|Сдать булыжник;DELIVER|minecraft:string|64|Сдать нити;KILL|any|220|Убить враждебных мобов
+w080	7	Испытание у старого моста	WALK|-|8000|Пройти пешком, блоков;KILL|any|220|Убить враждебных мобов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов
+w081	7	Испытание на болотах	DELIVER|minecraft:string|64|Сдать нити;KILL|minecraft:enderman|20|Убить эндерменов;KILL|minecraft:creeper|32|Убить криперов
+w082	7	Испытание в тёмном лесу	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов;BOW|any|100|Убить из лука или арбалета
+w083	7	Испытание у мельницы	KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Убить скелетов;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:spider_eye|24|Сдать паучьи глаза
+w084	7	Испытание в предгорьях	KILL|minecraft:creeper|32|Убить криперов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|48|Застрелить скелетов;NIGHT|any|4|Пережить ночей
+w085	7	Испытание на солончаках	DELIVER|minecraft:gunpowder|32|Сдать порох;DELIVER|minecraft:spider_eye|29|Сдать паучьи глаза;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|72|Застрелить скелетов
+w086	7	Испытание у заброшенной шахты	WALK|-|8000|Пройти пешком, блоков;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;KILL|any|220|Убить враждебных мобов
+w087	7	Испытание за рекой	KILL|minecraft:enderman|24|Убить эндерменов;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|60|Застрелить скелетов;DELIVER|minecraft:rotten_flesh|96|Сдать гнилую плоть
+w088	7	Испытание у погоста	DELIVER|minecraft:rotten_flesh|115|Сдать гнилую плоть;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби;DELIVER|minecraft:string|51|Сдать нити
+w089	7	Испытание на дальнем тракте	DELIVER|minecraft:iron_ingot|58|Сдать железные слитки;WALK|-|8000|Пройти пешком, блоков;KILL|minecraft:enderman|20|Убить эндерменов
+w090	7	Легенда у старого моста	WALK|-|8000|Пройти пешком, блоков;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|150|Убить зомби
+w091	7	Легенда на болотах	KILL|any|220|Убить враждебных мобов;DELIVER|minecraft:bone|72|Сдать кости;DELIVER|minecraft:gunpowder|40|Сдать порох
+w092	7	Легенда в тёмном лесу	DELIVER|minecraft:iron_ingot|48|Сдать железные слитки;DELIVER|minecraft:gunpowder|48|Сдать порох;BOW|any|80|Убить из лука или арбалета
+w093	7	Легенда у мельницы	DELIVER|minecraft:cobblestone|640|Сдать булыжник;DELIVER|minecraft:arrow|102|Сдать стрелы;KILL|minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager|120|Убить зомби
+w094	7	Легенда в предгорьях	KILL|any|176|Убить враждебных мобов;DELIVER|minecraft:gunpowder|32|Сдать порох;KILL|minecraft:spider,minecraft:cave_spider|64|Убить пауков
+w095	7	Легенда на солончаках	KILL|minecraft:enderman|24|Убить эндерменов;DELIVER|minecraft:string|51|Сдать нити;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|48|Застрелить скелетов
+w096	7	Легенда у заброшенной шахты	KILL|minecraft:creeper|40|Убить криперов;DELIVER|minecraft:bread|38|Сдать хлеб;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов
+w097	7	Легенда за рекой	DELIVER|minecraft:iron_ingot|48|Сдать железные слитки;WALK|-|9600|Пройти пешком, блоков;KILL|minecraft:skeleton,minecraft:stray,minecraft:bogged|90|Убить скелетов
+w098	7	Легенда у погоста	DELIVER|minecraft:bread|48|Сдать хлеб;DELIVER|minecraft:bone|86|Сдать кости;BOW|minecraft:skeleton,minecraft:stray,minecraft:bogged|48|Застрелить скелетов
+w099	7	Легенда на дальнем тракте	DELIVER|minecraft:string|64|Сдать нити;DELIVER|minecraft:gunpowder|32|Сдать порох;BOW|any|100|Убить из лука или арбалета
+s100	3	Поход за короной у старого моста	ROLE|lord|1|Убить хозяев построек;WALK|-|2000|Пройти пешком, блоков
+s101	3	Поход за короной на болотах	ROLE|lord|1|Убить хозяев построек;WALK|-|2000|Пройти пешком, блоков
+s102	3	Поход за короной в тёмном лесу	ROLE|lord|1|Убить хозяев построек;WALK|-|2000|Пройти пешком, блоков
+s103	3	Поход за короной у мельницы	ROLE|lord|1|Убить хозяев построек;WALK|-|2000|Пройти пешком, блоков
+s104	3	Поход за короной в предгорьях	ROLE|lord|1|Убить хозяев построек;WALK|-|2000|Пройти пешком, блоков
+w100	7	Поход за короной у старого моста	ROLE|lord|2|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков
+w101	7	Поход за короной на болотах	ROLE|lord|3|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков;ROLE|overlord|1|Убить владыку легендарной постройки
+w102	7	Поход за короной в тёмном лесу	ROLE|lord|2|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков
+w103	7	Поход за короной у мельницы	ROLE|lord|3|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков;ROLE|overlord|1|Убить владыку легендарной постройки
+w104	7	Поход за короной в предгорьях	ROLE|lord|2|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков
+w105	7	Поход за короной на солончаках	ROLE|lord|3|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков;ROLE|overlord|1|Убить владыку легендарной постройки
+w106	7	Поход за короной у заброшенной шахты	ROLE|lord|2|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков
+w107	7	Поход за короной за рекой	ROLE|lord|3|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков;ROLE|overlord|1|Убить владыку легендарной постройки
+w108	7	Поход за короной у погоста	ROLE|lord|2|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков
+w109	7	Поход за короной на дальнем тракте	ROLE|lord|3|Убить хозяев построек;WALK|-|6000|Пройти пешком, блоков;ROLE|overlord|1|Убить владыку легендарной постройки

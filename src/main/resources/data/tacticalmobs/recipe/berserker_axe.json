@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_axe",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "minecraft:goat_horn",
+    "minecraft:porkchop",
+    "minecraft:porkchop"
+  ],
+  "result": {
+    "id": "minecraft:iron_axe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "berserker_axe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Топор берсерка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Сильнее при малом здоровье",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:berserker_axe"
+    }
+  }
+}

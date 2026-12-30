@@ -1,0 +1,182 @@
+{
+  "parent": "tacticalmobs:found/any",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "Легендарные места"
+    },
+    "description": {
+      "translate": "Побывать во всех десяти постройках уровня 5"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "nightmare_throne": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:nightmare_throne"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "iron_kingdom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:iron_kingdom"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "abyss_labyrinth": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:abyss_labyrinth"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "frost_palace": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:frost_palace"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sun_tomb": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:sun_tomb"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "colosseum": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:colosseum"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "leviathan_wreck": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:leviathan_wreck"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "infernal_cathedral": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:infernal_cathedral"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "end_observatory": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:end_observatory"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "void_library": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:void_library"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 26
+  },
+  "gives": {
+    "id": "minecraft:stone_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "venom_fang"
+      },
+      "minecraft:custom_name": {
+        "translate": "Жало змеи",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Яд и слабость",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "xp": 2
+}

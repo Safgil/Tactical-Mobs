@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:lunar_shard",
+    "minecraft:lightning_rod",
+    "minecraft:copper_block",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "thunder_totem"
+      },
+      "minecraft:custom_name": {
+        "translate": "Тотем грома",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Молния по атакующему",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:thunder_totem",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:hunter_blade",
+    "unique:part_rider",
+    "minecraft:netherite_ingot",
+    "minecraft:nether_star",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "minecraft:gold_block",
+    "minecraft:gold_block"
+  ],
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "excalibur"
+      },
+      "minecraft:custom_name": {
+        "translate": "Экскалибур",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: световая волна",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:excalibur"
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

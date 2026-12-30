@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 20
+  },
+  "gives": {
+    "id": "minecraft:respawn_anchor",
+    "count": 1
+  },
+  "max_uses": 3,
+  "reputation_discount": 0.05,
+  "xp": 30
+}

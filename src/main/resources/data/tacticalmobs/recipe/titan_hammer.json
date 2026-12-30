@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:mace",
+    "unique:part_rider",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "minecraft:anvil",
+    "minecraft:iron_block",
+    "minecraft:iron_block"
+  ],
+  "result": {
+    "id": "minecraft:mace",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "titan_hammer"
+      },
+      "minecraft:custom_name": {
+        "translate": "Молот титана",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Круговая волна",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:titan_hammer"
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

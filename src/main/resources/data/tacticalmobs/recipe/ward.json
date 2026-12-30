@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:obsidian",
+    "minecraft:amethyst_shard",
+    "minecraft:amethyst_shard",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:lantern"
+  ],
+  "result": {
+    "id": "tacticalmobs:ward",
+    "count": 1
+  }
+}

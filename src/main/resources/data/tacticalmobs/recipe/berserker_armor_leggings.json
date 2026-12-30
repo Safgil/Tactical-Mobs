@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_leggings",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "minecraft:redstone_block",
+    "minecraft:redstone_block"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "berserker_armor_leggings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи берсерка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "+10%% урона ниже половины здоровья",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: убийства копят ярость до +30%% урона и лечат",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:berserker_armor_leggings",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tacticalmobs:berserker_armor"
+      }
+    }
+  }
+}

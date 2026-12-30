@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:turtle_helmet",
+    "minecraft:glow_ink_sac",
+    "minecraft:glow_ink_sac",
+    "minecraft:pufferfish",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals"
+  ],
+  "result": {
+    "id": "minecraft:turtle_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "diver_helm"
+      },
+      "minecraft:custom_name": {
+        "translate": "Панцирь ныряльщика",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Долго дышит под водой",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Под водой: зрение и скорость плавания",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:respiration": 3,
+        "minecraft:aqua_affinity": 1
+      }
+    }
+  }
+}

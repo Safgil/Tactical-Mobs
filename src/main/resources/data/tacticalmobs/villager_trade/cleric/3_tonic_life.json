@@ -1,0 +1,44 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 10
+  },
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "tonic_life"
+      },
+      "minecraft:custom_name": {
+        "translate": "Живая вода",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Лечит сразу и регенерация II, 30 с",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "minecraft:regeneration",
+            "duration": 600,
+            "amplifier": 1
+          },
+          {
+            "id": "minecraft:instant_health",
+            "duration": 20,
+            "amplifier": 0
+          }
+        ]
+      }
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

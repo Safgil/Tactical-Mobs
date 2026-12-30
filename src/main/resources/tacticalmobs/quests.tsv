@@ -1,0 +1,84 @@
+main	KILL	minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager	10	1	Первая кровь	Мертвецы ходят под окнами. Убавь их.	-
+main	DELIVER	minecraft:bread	8	1	Хлеб для дозорных	Дозорные не ели со вчерашнего дня.	-
+main	KILL	minecraft:skeleton,minecraft:stray,minecraft:bogged	8	1	Свист стрел	Лучники костяные пристрелялись к воротам.	-
+main	DELIVER	minecraft:cobblestone	64	1	Камень для стены	Начнём чинить стену.	-
+main	WALK	-	800	1	Обход	Пройди вокруг, посмотри, откуда лезут.	-
+main	NIGHT	any	1	1	Первая ночь	Переживи ночь, и мы поговорим всерьёз.	-
+main	KILL	minecraft:spider,minecraft:cave_spider	10	1	Паутина на колодце	Пауки свили гнёзда у воды.	-
+main	KILL	any	40	1	Глава I: Стража деревни	Покажи, что ты нам защитник.	magnet
+main	DELIVER	minecraft:iron_ingot	16	1	Железо для кузни	Без железа копий не будет.	-
+main	KILL	minecraft:creeper	8	1	Тихая смерть	Криперы подбираются к домам.	-
+main	DELIVER	minecraft:arrow	48	2	Колчаны	Дозору нечем стрелять.	-
+main	BOW	any	20	2	Выстрел с крыши	Бей их издалека.	-
+main	DELIVER	minecraft:coal	48	2	Огни на стенах	Факелы гаснут, нужен уголь.	-
+main	NIGHT	any	2	2	Две ночи	Выстой две ночи.	-
+main	WALK	-	2000	2	Дальние тропы	Найди, откуда идёт беда.	-
+main	ROLE	commander	1	2	Глава II: Голова отряда	У них появился вожак. Убери его.	grapple
+main	KILL	minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager	60	2	Мёртвая волна	Идёт целая орда.	-
+main	DELIVER	minecraft:gunpowder	16	2	Подрывной запас	Сделаем заряды против них.	-
+main	KILL	minecraft:enderman	6	2	Чужие глаза	Кто-то следит из темноты.	-
+main	NIGHT	special	1	2	Дурное небо	Переживи особую ночь.	-
+main	DELIVER	minecraft:golden_apple	2	3	Лекарство для раненых	Без яблок они не встанут.	-
+main	ROLE	shaman	1	3	Голос во тьме	Шаман поднимает мёртвых. Заставь его молчать.	-
+main	KILL	any	120	3	Долгая оборона	Держись, защитник.	-
+main	BOW	minecraft:skeleton,minecraft:stray,minecraft:bogged	30	3	Глава III: Дуэль стрелков	Перестреляй их лучших лучников.	freeze_staff
+main	DELIVER	minecraft:diamond	8	3	Печать кузнеца	Для оберега нужны алмазы.	-
+main	KILL	minecraft:witch	4	3	Чёрное варево	Ведьмы отравили поля.	-
+main	WALK	-	4000	3	Паломничество	Обойди святые места.	-
+main	ROLE	shield	3	3	Стена щитов	Их щитоносцы идут строем.	-
+main	NIGHT	special	2	3	Сердце тьмы	Две особые ночи. Выдержишь?	-
+main	KILL	any	250	3	Глава IV: Спаситель деревни	Последняя орда. Покончи с ней.	storm_rod
+main	ROLE	lord	1	3	Глава V: Хозяева руин	В старых постройках кто-то командует. Найди и убей.	-
+main	WALK	-	5000	3	Дальняя экспедиция	Такие места стоят далеко. Собирайся в путь.	-
+main	ROLE	lord	3	3	Три короны	Сними ещё три головы.	-
+main	ROLE	overlord	1	3	Владыка владык	Самые сильные сидят в легендарных местах.	hunter_beacon
+elder	DELIVER	minecraft:wheat	32	1	Амбар пуст	Зерно на исходе.	-
+elder	KILL	minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager	20	1	Покой на кладбище	Предки беспокоятся.	-
+elder	DELIVER	minecraft:emerald	8	1	Дань соседям	Нужно откупиться от купцов.	-
+elder	WALK	-	1500	2	Гонец	Отнеси вести по округе.	-
+elder	DELIVER	minecraft:oak_log	48	2	Новые дома	Людям нужна крыша.	-
+elder	NIGHT	any	2	2	Спокойный сон	Пусть деревня выспится.	-
+elder	KILL	minecraft:creeper	12	3	Площадь под угрозой	Они взрывают наши дома.	-
+elder	DELIVER	minecraft:gold_ingot	12	3	Колокол	Отольём новый колокол.	-
+elder	ROLE	commander	2	3	Без вожаков	Обезглавь их отряды.	-
+elder	NIGHT	special	2	3	Завет старосты	Переживи то, что не пережил мой дед.	war_drum
+smith	DELIVER	minecraft:coal	32	1	Растопить горн	Горн холодный.	-
+smith	DELIVER	minecraft:iron_ingot	12	1	Заготовки	Нужен металл.	-
+smith	KILL	minecraft:skeleton,minecraft:stray,minecraft:bogged	20	1	Костяная мука	Для закалки нужны кости. Добудь сам.	-
+smith	DELIVER	minecraft:copper_ingot	32	2	Медные скобы	Двери разваливаются.	-
+smith	DELIVER	minecraft:lava_bucket	1	2	Жар недр	Принеси настоящий жар.	-
+smith	KILL	minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager	50	2	Проверка клинка	Испытай мой меч в деле.	-
+smith	DELIVER	minecraft:redstone	48	3	Хитрый механизм	Задумал я ловушку.	-
+smith	DELIVER	minecraft:obsidian	8	3	Наковальня предков	Нужно основание покрепче.	-
+smith	ROLE	shield	2	3	Чужая сталь	Посмотри, чем они закрываются.	-
+smith	DELIVER	minecraft:netherite_scrap	2	3	Шедевр мастера	Последняя работа моей жизни.	titan_axe
+healer	DELIVER	minecraft:sweet_berries	24	1	Ягоды для отвара	Дети кашляют.	-
+healer	DELIVER	minecraft:spider_eye	8	1	Яд против яда	Нужны паучьи глаза.	-
+healer	KILL	minecraft:spider,minecraft:cave_spider	25	1	Укусы	Слишком много укушенных.	-
+healer	DELIVER	minecraft:honey_bottle	6	2	Сладкое лекарство	Мёд лечит горло.	-
+healer	DELIVER	minecraft:glow_berries	16	2	Ночной настой	Чтобы видеть в темноте.	-
+healer	KILL	minecraft:witch	2	2	Соперницы	Ведьмы портят мои травы.	-
+healer	DELIVER	minecraft:nether_wart	16	3	Адская основа	Без неё зелья пусты.	-
+healer	KILL	minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:zombie_villager	60	3	Зараза	Мертвецы разносят хворь.	-
+healer	DELIVER	minecraft:ghast_tear	2	3	Слёзы небес	Редкий ингредиент.	-
+healer	DELIVER	minecraft:golden_carrot	24	3	Великий эликсир	Свари со мной главное лекарство.	healer_censer
+hunter	BOW	any	10	1	Твёрдая рука	Покажи, как стреляешь.	-
+hunter	DELIVER	minecraft:feather	24	1	Оперение	Мне нужны перья.	-
+hunter	KILL	minecraft:spider,minecraft:cave_spider	20	1	Ловчие сети	Очисти тропу от пауков.	-
+hunter	BOW	minecraft:skeleton,minecraft:stray,minecraft:bogged	15	2	Лучник на лучника	Отплати им той же стрелой.	-
+hunter	WALK	-	3000	2	Следы	Выследи, где их лагерь.	-
+hunter	DELIVER	minecraft:leather	16	2	Новый колчан	Нужна кожа.	-
+hunter	BOW	minecraft:creeper	8	3	Не подпускай	Снимай криперов издали.	-
+hunter	KILL	minecraft:enderman	10	3	Ночной зверь	Эндермены распугали дичь.	-
+hunter	BOW	any	80	3	Сотня промахов	А теперь без промахов.	-
+hunter	ROLE	commander	3	3	Королевская добыча	Три вожака. Достойный трофей.	swap_bow
+chronicler	DELIVER	minecraft:paper	24	1	Чистые страницы	Мне не на чем писать.	-
+chronicler	DELIVER	minecraft:ink_sac	8	1	Чернила	Перо сохнет.	-
+chronicler	WALK	-	2500	1	Карта земель	Обойди округу для карты.	-
+chronicler	NIGHT	any	3	2	Три записи	Опиши три ночи.	-
+chronicler	DELIVER	minecraft:book	6	2	Переплёты	Летопись растёт.	-
+chronicler	KILL	minecraft:enderman	8	2	Шёпот пустоты	Узнай, чего хотят высокие тени.	-
+chronicler	DELIVER	minecraft:amethyst_shard	16	3	Линзы	Чтобы читать старые руны.	-
+chronicler	NIGHT	special	1	3	Знамение	Увидь особое небо своими глазами.	-
+chronicler	ROLE	shaman	2	3	Запретные слова	Шаманы знают то, что не должны.	-
+chronicler	DELIVER	minecraft:echo_shard	2	3	Последняя глава	Эхо прошлого замкнёт летопись.	death_compass

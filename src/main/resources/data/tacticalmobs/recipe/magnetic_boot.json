@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_boots",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:compass",
+    "minecraft:redstone_block",
+    "minecraft:redstone_block"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "magnetic_boot"
+      },
+      "minecraft:custom_name": {
+        "translate": "Магнитный ботинок",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Притягивает предметы (присядь, чтобы выключить)",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:magnetic_boot"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:part_thief",
+    "minecraft:bundle",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:life_amber",
+    "minecraft:cake",
+    "minecraft:firework_rocket",
+    "minecraft:firework_rocket"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "surprise_bag"
+      },
+      "minecraft:custom_name": {
+        "translate": "Мешок сюрпризов",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Случайный предмет",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:surprise_bag",
+      "minecraft:max_stack_size": 16
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

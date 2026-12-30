@@ -1,0 +1,50 @@
+{
+  "structures": [
+    {
+      "structure": "tacticalmobs:bandit_outpost",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:watch_tower",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:graveyard",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:sun_shrine",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:jungle_hut",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:savanna_fort",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:old_windmill",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:beach_wreck",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:flooded_mine",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:root_cellar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 16,
+    "salt": 738019
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 28
+  },
+  "gives": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "grapple"
+      },
+      "minecraft:custom_name": {
+        "translate": "Крюк-кошка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: притягивает к блоку (до 32)",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 15
+}

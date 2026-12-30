@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:weaponsmith/5_1",
+    "tacticalmobs:weaponsmith/5_2",
+    "tacticalmobs:weaponsmith/5_3",
+    "tacticalmobs:weaponsmith/5_4",
+    "tacticalmobs:weaponsmith/5_chain_blade"
+  ]
+}

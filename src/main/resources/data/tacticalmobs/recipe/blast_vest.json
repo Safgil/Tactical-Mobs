@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_chestplate",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:slime_ball",
+    "minecraft:slime_ball",
+    "minecraft:sand",
+    "minecraft:sand",
+    "minecraft:gunpowder"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "blast_vest"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапёрный жилет",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Против взрывов криперов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Пережив взрыв, восстанавливаешься",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:blast_protection": 4,
+        "minecraft:unbreaking": 2
+      }
+    }
+  }
+}

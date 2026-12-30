@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "minecraft:breeze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:phantom_membrane"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "wind_staff"
+      },
+      "minecraft:custom_name": {
+        "translate": "Посох ветра",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Воздушная волна",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:wind_staff",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

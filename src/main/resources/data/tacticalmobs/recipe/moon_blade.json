@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:undead_bane",
+    "minecraft:diamond",
+    "minecraft:diamond",
+    "minecraft:amethyst_block",
+    "minecraft:amethyst_block",
+    "minecraft:ghast_tear",
+    "minecraft:clock",
+    "minecraft:glowstone",
+    "minecraft:glowstone"
+  ],
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "moon_blade"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лунный клинок",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ночью удар по враждебному мобу лечит",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

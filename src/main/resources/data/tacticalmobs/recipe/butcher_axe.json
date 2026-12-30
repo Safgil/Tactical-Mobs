@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_axe",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:flint",
+    "minecraft:flint",
+    "minecraft:smoker"
+  ],
+  "result": {
+    "id": "minecraft:iron_axe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "butcher_axe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Тесак мясника",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Тяжёлый удар",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Иногда с добычи падает стейк",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 4,
+        "minecraft:looting": 2
+      }
+    }
+  }
+}

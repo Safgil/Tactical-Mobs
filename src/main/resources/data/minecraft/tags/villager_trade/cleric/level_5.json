@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:cleric/5_1",
+    "tacticalmobs:cleric/5_2",
+    "tacticalmobs:cleric/5_3",
+    "tacticalmobs:cleric/5_4",
+    "tacticalmobs:cleric/5_healer_censer",
+    "tacticalmobs:cleric/5_blink_fang"
+  ]
+}

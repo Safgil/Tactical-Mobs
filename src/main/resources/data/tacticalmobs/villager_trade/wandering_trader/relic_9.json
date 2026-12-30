@@ -1,0 +1,31 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 30
+  },
+  "gives": {
+    "id": "minecraft:iron_hoe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "soul_scythe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Коса душ",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Убийство даёт щит и силу",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "xp": 2
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_pickaxe",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:life_amber",
+    "minecraft:lapis_block",
+    "minecraft:lapis_block",
+    "minecraft:book"
+  ],
+  "result": {
+    "id": "minecraft:iron_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "rune_pickaxe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Руническая кирка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Больше опыта",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:rune_pickaxe"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bow",
+    "minecraft:blaze_powder",
+    "minecraft:blaze_powder",
+    "minecraft:blaze_powder",
+    "minecraft:magma_cream",
+    "minecraft:fire_charge"
+  ],
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ember_bow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Тлеющий лук",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Горящие стрелы",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Попадание поджигает врагов рядом",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:flame": 1,
+        "minecraft:power": 2,
+        "minecraft:unbreaking": 2
+      }
+    }
+  }
+}

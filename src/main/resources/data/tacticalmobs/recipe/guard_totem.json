@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:echo_shard",
+    "minecraft:totem_of_undying",
+    "minecraft:gold_block",
+    "minecraft:gold_block",
+    "minecraft:shield",
+    "minecraft:iron_block",
+    "minecraft:iron_block"
+  ],
+  "result": {
+    "id": "minecraft:echo_shard",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "guard_totem"
+      },
+      "minecraft:custom_name": {
+        "translate": "Тотем стража",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "В инвентаре спасает от смерти и отбрасывает мобов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Спасения мода: не чаще раза в 5 минут",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

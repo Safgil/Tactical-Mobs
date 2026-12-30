@@ -1,0 +1,31 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 30
+  },
+  "gives": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "frog_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лягушачьи сапоги",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Высокий прыжок и быстрое плавание",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 15
+}

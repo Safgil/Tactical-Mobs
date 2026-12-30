@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:compass",
+    "minecraft:glowstone",
+    "minecraft:glowstone",
+    "minecraft:ender_eye",
+    "minecraft:bell",
+    "minecraft:copper_ingot",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "minecraft:compass",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_beacon"
+      },
+      "minecraft:custom_name": {
+        "translate": "Маяк охотника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: подсвечивает мобов в 32 блоках, раз в минуту",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

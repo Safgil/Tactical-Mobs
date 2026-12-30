@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_boots",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:snow_block",
+    "minecraft:snow_block",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ice_armor_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапоги льда",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Замедляет атакующих",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: при малом здоровье замораживает всех вокруг (60 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:ice_armor_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tacticalmobs:ice_armor"
+      }
+    }
+  }
+}

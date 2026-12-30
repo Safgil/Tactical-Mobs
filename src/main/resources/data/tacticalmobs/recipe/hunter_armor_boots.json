@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_boots",
+    "tacticalmobs:life_amber",
+    "minecraft:rabbit_hide",
+    "minecraft:rabbit_hide",
+    "minecraft:rabbit_hide"
+  ],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_armor_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапоги охотника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "+5%% урона; с 2 частями скорость",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: удар помечает врага: свечение и +15%% урона",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:hunter_armor_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tacticalmobs:hunter_armor"
+      }
+    }
+  }
+}

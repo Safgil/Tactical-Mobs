@@ -1,0 +1,86 @@
+{
+  "parent": "tacticalmobs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": {
+      "translate": "Первая находка"
+    },
+    "description": {
+      "translate": "Найти любую постройку мода"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "in": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "tacticalmobs:hunter_lodge",
+                  "tacticalmobs:fisher_shack",
+                  "tacticalmobs:abandoned_farm",
+                  "tacticalmobs:traveler_camp",
+                  "tacticalmobs:lumber_camp",
+                  "tacticalmobs:old_well",
+                  "tacticalmobs:druid_circle",
+                  "tacticalmobs:swamp_stilts",
+                  "tacticalmobs:snow_shelter",
+                  "tacticalmobs:nomad_tents",
+                  "tacticalmobs:bandit_outpost",
+                  "tacticalmobs:watch_tower",
+                  "tacticalmobs:graveyard",
+                  "tacticalmobs:sun_shrine",
+                  "tacticalmobs:jungle_hut",
+                  "tacticalmobs:savanna_fort",
+                  "tacticalmobs:old_windmill",
+                  "tacticalmobs:beach_wreck",
+                  "tacticalmobs:flooded_mine",
+                  "tacticalmobs:root_cellar",
+                  "tacticalmobs:ruined_chapel",
+                  "tacticalmobs:sand_pyramid",
+                  "tacticalmobs:jungle_temple",
+                  "tacticalmobs:mason_keep",
+                  "tacticalmobs:lighthouse",
+                  "tacticalmobs:frozen_tower",
+                  "tacticalmobs:crypt",
+                  "tacticalmobs:sunken_brig",
+                  "tacticalmobs:clay_ziggurat",
+                  "tacticalmobs:old_bridge",
+                  "tacticalmobs:black_citadel",
+                  "tacticalmobs:necro_catacombs",
+                  "tacticalmobs:war_arena",
+                  "tacticalmobs:dwarf_forge",
+                  "tacticalmobs:copper_workshop",
+                  "tacticalmobs:pale_manor",
+                  "tacticalmobs:tide_sanctum",
+                  "tacticalmobs:deep_vault",
+                  "tacticalmobs:blaze_bastion",
+                  "tacticalmobs:soul_spire",
+                  "tacticalmobs:nightmare_throne",
+                  "tacticalmobs:iron_kingdom",
+                  "tacticalmobs:abyss_labyrinth",
+                  "tacticalmobs:frost_palace",
+                  "tacticalmobs:sun_tomb",
+                  "tacticalmobs:colosseum",
+                  "tacticalmobs:leviathan_wreck",
+                  "tacticalmobs:infernal_cathedral",
+                  "tacticalmobs:end_observatory",
+                  "tacticalmobs:void_library"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

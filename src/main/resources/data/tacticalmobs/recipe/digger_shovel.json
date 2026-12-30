@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_shovel",
+    "minecraft:sugar",
+    "minecraft:sugar",
+    "minecraft:sugar",
+    "minecraft:redstone_block",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "minecraft:iron_shovel",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "digger_shovel"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лопата землекопа",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Копает мгновенно",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Находит клады в земле и песке",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 5,
+        "minecraft:unbreaking": 3
+      }
+    }
+  }
+}

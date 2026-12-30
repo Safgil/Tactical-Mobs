@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:golden_pickaxe",
+    "minecraft:slime_ball",
+    "minecraft:slime_ball",
+    "minecraft:slime_ball",
+    "minecraft:honeycomb",
+    "minecraft:honeycomb",
+    "minecraft:white_wool"
+  ],
+  "result": {
+    "id": "minecraft:golden_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "gentle_pick"
+      },
+      "minecraft:custom_name": {
+        "translate": "Бережная кирка",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Шёлковое касание",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Иногда восстанавливает прочность",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:silk_touch": 1,
+        "minecraft:unbreaking": 3
+      }
+    }
+  }
+}

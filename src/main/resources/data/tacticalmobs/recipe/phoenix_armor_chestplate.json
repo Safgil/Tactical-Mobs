@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:netherite_chestplate",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:void_core",
+    "minecraft:totem_of_undying"
+  ],
+  "result": {
+    "id": "minecraft:netherite_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "phoenix_armor_chestplate"
+      },
+      "minecraft:custom_name": {
+        "translate": "Нагрудник феникса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "-10%% урона от огня",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: спасает от смерти (10 мин), поджигает атакующих",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:phoenix_armor_chestplate",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tacticalmobs:phoenix_armor"
+      }
+    }
+  }
+}

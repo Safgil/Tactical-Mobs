@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:piercer",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "minecraft:piston",
+    "minecraft:tripwire_hook",
+    "minecraft:iron_block"
+  ],
+  "result": {
+    "id": "minecraft:crossbow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "destroyer_crossbow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Арбалет разрушителя",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Пробивает троих",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:destroyer_crossbow",
+      "minecraft:enchantments": {
+        "minecraft:piercing": 2
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:obsidian",
+    "minecraft:gold_block",
+    "minecraft:netherrack",
+    "minecraft:iron_chain"
+  ],
+  "result": {
+    "id": "minecraft:magma_cream",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "lava_charm"
+      },
+      "minecraft:custom_name": {
+        "translate": "Оберег от лавы",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "В руке: огнестойкость",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "tacticalmobs:found/tier4",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": {
+      "translate": "Шпиль потерянных душ"
+    },
+    "description": {
+      "translate": "Найти: Шпиль потерянных душ"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "in": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:soul_spire"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:shield",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:iron_block",
+    "minecraft:iron_block",
+    "minecraft:turtle_scute"
+  ],
+  "result": {
+    "id": "minecraft:shield",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "bulwark"
+      },
+      "minecraft:custom_name": {
+        "translate": "Несокрушимый щит",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Очень прочный",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Присядь со щитом в руке: сопротивление",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1
+      }
+    }
+  }
+}

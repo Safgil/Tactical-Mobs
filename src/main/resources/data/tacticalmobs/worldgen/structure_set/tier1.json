@@ -1,0 +1,50 @@
+{
+  "structures": [
+    {
+      "structure": "tacticalmobs:hunter_lodge",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:fisher_shack",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:abandoned_farm",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:traveler_camp",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:lumber_camp",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:old_well",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:druid_circle",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:swamp_stilts",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:snow_shelter",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:nomad_tents",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 32,
+    "separation": 12,
+    "salt": 730100
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:part_bomber",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "minecraft:creeper_head",
+    "minecraft:redstone_block",
+    "minecraft:repeater",
+    "minecraft:repeater"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "creeper_remote"
+      },
+      "minecraft:custom_name": {
+        "translate": "Пульт криперов",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Криперы идут за тобой",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:creeper_remote",
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

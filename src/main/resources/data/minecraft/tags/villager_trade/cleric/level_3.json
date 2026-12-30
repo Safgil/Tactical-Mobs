@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:cleric/3_1",
+    "tacticalmobs:cleric/3_2",
+    "tacticalmobs:cleric/3_3",
+    "tacticalmobs:cleric/3_4",
+    "tacticalmobs:cleric/3_tonic_life"
+  ]
+}

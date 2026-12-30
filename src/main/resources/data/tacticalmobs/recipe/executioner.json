@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_axe",
+    "minecraft:diamond",
+    "minecraft:diamond",
+    "minecraft:bone_block",
+    "minecraft:bone_block",
+    "minecraft:anvil",
+    "minecraft:wither_rose"
+  ],
+  "result": {
+    "id": "minecraft:iron_axe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "executioner"
+      },
+      "minecraft:custom_name": {
+        "translate": "Топор палача",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "+50%% урона мобам с низким здоровьем",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

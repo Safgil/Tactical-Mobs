@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_axe",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:stripped_oak_log",
+    "minecraft:stripped_oak_log",
+    "minecraft:honeycomb",
+    "minecraft:honeycomb",
+    "minecraft:shears"
+  ],
+  "result": {
+    "id": "minecraft:diamond_axe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "lumber_axe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Топор лесоруба",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Срубает всё дерево",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:lumber_axe"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:golden_sword",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:flint_and_steel"
+  ],
+  "result": {
+    "id": "minecraft:golden_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "flame_saber"
+      },
+      "minecraft:custom_name": {
+        "translate": "Огненная сабля",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Поджигает врагов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Горящий враг при смерти поджигает соседей",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:fire_aspect": 2,
+        "minecraft:sharpness": 4,
+        "minecraft:unbreaking": 3
+      }
+    }
+  }
+}

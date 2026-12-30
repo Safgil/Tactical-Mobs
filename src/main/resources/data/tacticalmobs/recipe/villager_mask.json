@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_helmet",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:emerald_block",
+    "minecraft:paper",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "villager_mask"
+      },
+      "minecraft:custom_name": {
+        "translate": "Маска жителя",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Скидки, дальние мобы не замечают",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:villager_mask"
+    }
+  }
+}

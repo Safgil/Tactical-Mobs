@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:phoenix_feather",
+    "minecraft:elytra",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:totem_of_undying"
+  ],
+  "result": {
+    "id": "minecraft:elytra",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "phoenix_wings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Крылья феникса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Надетые: присядь на земле, чтобы взлететь",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:phoenix_wings",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tacticalmobs:phoenix_wings",
+        "damage_on_hurt": false
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:part_thief",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:echo_shard",
+    "minecraft:black_wool",
+    "minecraft:black_wool",
+    "minecraft:black_wool"
+  ],
+  "result": {
+    "id": "minecraft:phantom_membrane",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "shadow_cloak"
+      },
+      "minecraft:custom_name": {
+        "translate": "Плащ тени",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: невидимость, мобы теряют цель, 60 с",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

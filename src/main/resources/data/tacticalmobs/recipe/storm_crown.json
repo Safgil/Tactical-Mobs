@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:golden_helmet",
+    "minecraft:breeze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:copper_block",
+    "minecraft:copper_block",
+    "minecraft:lightning_rod"
+  ],
+  "result": {
+    "id": "minecraft:golden_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "storm_crown"
+      },
+      "minecraft:custom_name": {
+        "translate": "Венец бури",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "При уроне отбрасывает врагов, 8 с",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

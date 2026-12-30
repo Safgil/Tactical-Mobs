@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:condition","property":"minecraft:using_item","on_false":{"type":"minecraft:model","model":"tacticalmobs:item/hunter_spear"},"on_true":{"type":"minecraft:model","model":"tacticalmobs:item/hunter_spear_throwing"}}}

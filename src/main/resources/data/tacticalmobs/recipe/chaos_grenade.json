@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:void_core",
+    "minecraft:gunpowder",
+    "minecraft:gunpowder",
+    "minecraft:slime_ball",
+    "minecraft:glowstone_dust",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "chaos_grenade"
+      },
+      "minecraft:custom_name": {
+        "translate": "Граната хаоса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Случайные эффекты",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:chaos_grenade",
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

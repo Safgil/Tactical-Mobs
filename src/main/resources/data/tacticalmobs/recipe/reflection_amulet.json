@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:amethyst_block",
+    "minecraft:glass",
+    "minecraft:glass",
+    "minecraft:iron_chain",
+    "minecraft:shield"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "reflection_amulet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Амулет отражения",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Отражает урон",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:reflection_amulet",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

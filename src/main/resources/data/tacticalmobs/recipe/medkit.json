@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:golden_apple",
+    "minecraft:glistering_melon_slice",
+    "minecraft:glistering_melon_slice",
+    "minecraft:honey_bottle",
+    "minecraft:white_wool"
+  ],
+  "result": {
+    "id": "minecraft:rabbit_foot",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "medkit"
+      },
+      "minecraft:custom_name": {
+        "translate": "Полевая аптечка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: полное лечение",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

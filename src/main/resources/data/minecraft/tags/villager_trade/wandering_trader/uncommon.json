@@ -1,0 +1,27 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:wandering_trader/uncommon_1",
+    "tacticalmobs:wandering_trader/uncommon_2",
+    "tacticalmobs:wandering_trader/uncommon_3",
+    "tacticalmobs:wandering_trader/uncommon_4",
+    "tacticalmobs:wandering_trader/uncommon_5",
+    "tacticalmobs:wandering_trader/uncommon_6",
+    "tacticalmobs:wandering_trader/uncommon_7",
+    "tacticalmobs:wandering_trader/uncommon_8",
+    "tacticalmobs:wandering_trader/uncommon_9",
+    "tacticalmobs:wandering_trader/uncommon_10",
+    "tacticalmobs:wandering_trader/uncommon_11",
+    "tacticalmobs:wandering_trader/uncommon_12",
+    "tacticalmobs:wandering_trader/relic_1",
+    "tacticalmobs:wandering_trader/relic_2",
+    "tacticalmobs:wandering_trader/relic_3",
+    "tacticalmobs:wandering_trader/relic_4",
+    "tacticalmobs:wandering_trader/relic_5",
+    "tacticalmobs:wandering_trader/relic_6",
+    "tacticalmobs:wandering_trader/relic_7",
+    "tacticalmobs:wandering_trader/relic_8",
+    "tacticalmobs:wandering_trader/relic_9",
+    "tacticalmobs:wandering_trader/relic_10"
+  ]
+}

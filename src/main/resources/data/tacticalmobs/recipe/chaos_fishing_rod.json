@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "tacticalmobs:void_core",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:nautilus_shell",
+    "minecraft:pufferfish"
+  ],
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "chaos_fishing_rod"
+      },
+      "minecraft:custom_name": {
+        "translate": "Удочка хаоса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Странный улов",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:chaos_fishing_rod"
+    }
+  }
+}

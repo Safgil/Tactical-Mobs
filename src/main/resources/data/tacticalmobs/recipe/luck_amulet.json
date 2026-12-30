@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:rabbit_foot",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:gold_nugget",
+    "minecraft:iron_chain"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "luck_amulet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Амулет удачи",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Удача и редкий дроп",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:luck_amulet",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tacticalmobs:item/shadow_armor_boots"
+  }
+}

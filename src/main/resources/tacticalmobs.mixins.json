@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.tacticalmobs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MobAccessor",
+    "SensingMixin",
+    "HurtByTargetGoalMixin",
+    "ProjectileMixin",
+    "ServerExplosionMixin",
+    "PerkDamageMixin",
+    "UniqueIngredientMixin",
+    "PlacedOreMixin"
+  ],
+  "client": [
+    "SkyColorMixin",
+    "JeiSubtypeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

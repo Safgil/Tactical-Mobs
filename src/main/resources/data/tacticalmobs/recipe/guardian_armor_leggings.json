@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_leggings",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:storm_crystal",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:iron_block"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "guardian_armor_leggings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи стража",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "-12%% урона от взрывов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: присядь — защита тебе и союзникам рядом",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:guardian_armor_leggings",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tacticalmobs:guardian_armor"
+      }
+    }
+  }
+}

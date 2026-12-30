@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_chestplate",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:powder_snow_bucket"
+  ],
+  "result": {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ice_armor_chestplate"
+      },
+      "minecraft:custom_name": {
+        "translate": "Нагрудник льда",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Замедляет атакующих",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: при малом здоровье замораживает всех вокруг (60 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:ice_armor_chestplate",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tacticalmobs:ice_armor"
+      }
+    }
+  }
+}

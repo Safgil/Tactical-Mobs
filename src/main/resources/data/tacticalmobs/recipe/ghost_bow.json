@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:ranger_bow",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:echo_shard"
+  ],
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ghost_bow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лук призрака",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Стрелы сквозь преграды",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:ghost_bow"
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_pickaxe",
+    "minecraft:lapis_block",
+    "minecraft:lapis_block",
+    "minecraft:lapis_block",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:rabbit_foot"
+  ],
+  "result": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "lucky_pick"
+      },
+      "minecraft:custom_name": {
+        "translate": "Кирка удачи",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Больше руды",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Руда иногда дарит изумруд",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:fortune": 3,
+        "minecraft:unbreaking": 2
+      }
+    }
+  }
+}

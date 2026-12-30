@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_chestplate",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "minecraft:porkchop",
+    "minecraft:porkchop",
+    "minecraft:porkchop"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "berserker_armor_chestplate"
+      },
+      "minecraft:custom_name": {
+        "translate": "Нагрудник берсерка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "+10%% урона ниже половины здоровья",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: убийства копят ярость до +30%% урона и лечат",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:berserker_armor_chestplate",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tacticalmobs:berserker_armor"
+      }
+    }
+  }
+}

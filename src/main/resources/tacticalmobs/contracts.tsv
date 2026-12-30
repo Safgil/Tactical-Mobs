@@ -1,0 +1,400 @@
+c001	day	1	DELIVER	minecraft:coal	16	Сдать: Уголь	-	0
+c002	day	2	DELIVER	minecraft:coal	48	Сдать: Уголь	-	0
+c003	day	3	DELIVER	minecraft:coal	96	Сдать: Уголь	-	0
+c004	day	1	DELIVER	minecraft:raw_iron	8	Сдать: Рудное железо	-	0
+c005	day	2	DELIVER	minecraft:raw_iron	24	Сдать: Рудное железо	-	0
+c006	day	3	DELIVER	minecraft:raw_iron	48	Сдать: Рудное железо	-	0
+c007	day	1	DELIVER	minecraft:raw_copper	16	Сдать: Рудная медь	-	0
+c008	day	2	DELIVER	minecraft:raw_copper	48	Сдать: Рудная медь	-	0
+c009	day	3	DELIVER	minecraft:raw_copper	96	Сдать: Рудная медь	-	0
+c010	day	1	DELIVER	minecraft:raw_gold	4	Сдать: Рудное золото	-	0
+c011	day	2	DELIVER	minecraft:raw_gold	12	Сдать: Рудное золото	-	0
+c012	day	3	DELIVER	minecraft:raw_gold	24	Сдать: Рудное золото	-	0
+c013	day	1	DELIVER	minecraft:diamond	1	Сдать: Алмазы	-	0
+c014	day	2	DELIVER	minecraft:diamond	3	Сдать: Алмазы	-	0
+c015	day	3	DELIVER	minecraft:diamond	8	Сдать: Алмазы	-	0
+c016	day	1	DELIVER	minecraft:redstone	16	Сдать: Редстоун	-	0
+c017	day	2	DELIVER	minecraft:redstone	48	Сдать: Редстоун	-	0
+c018	day	3	DELIVER	minecraft:redstone	96	Сдать: Редстоун	-	0
+c019	day	1	DELIVER	minecraft:lapis_lazuli	8	Сдать: Лазурит	-	0
+c020	day	2	DELIVER	minecraft:lapis_lazuli	24	Сдать: Лазурит	-	0
+c021	day	3	DELIVER	minecraft:lapis_lazuli	48	Сдать: Лазурит	-	0
+c022	day	1	DELIVER	minecraft:oak_log	16	Сдать: Дубовые брёвна	-	0
+c023	day	2	DELIVER	minecraft:oak_log	48	Сдать: Дубовые брёвна	-	0
+c024	day	3	DELIVER	minecraft:oak_log	96	Сдать: Дубовые брёвна	-	0
+c025	day	1	DELIVER	minecraft:spruce_log	16	Сдать: Еловые брёвна	-	0
+c026	day	2	DELIVER	minecraft:spruce_log	48	Сдать: Еловые брёвна	-	0
+c027	day	3	DELIVER	minecraft:spruce_log	96	Сдать: Еловые брёвна	-	0
+c028	day	1	DELIVER	minecraft:birch_log	16	Сдать: Берёзовые брёвна	-	0
+c029	day	2	DELIVER	minecraft:birch_log	48	Сдать: Берёзовые брёвна	-	0
+c030	day	3	DELIVER	minecraft:birch_log	96	Сдать: Берёзовые брёвна	-	0
+c031	day	1	DELIVER	minecraft:cobblestone	64	Сдать: Булыжник	-	0
+c032	day	2	DELIVER	minecraft:cobblestone	192	Сдать: Булыжник	-	0
+c033	day	3	DELIVER	minecraft:cobblestone	384	Сдать: Булыжник	-	0
+c034	day	1	DELIVER	minecraft:sand	32	Сдать: Песок	-	0
+c035	day	2	DELIVER	minecraft:sand	96	Сдать: Песок	-	0
+c036	day	3	DELIVER	minecraft:sand	192	Сдать: Песок	-	0
+c037	day	1	DELIVER	minecraft:gravel	16	Сдать: Гравий	-	0
+c038	day	2	DELIVER	minecraft:gravel	48	Сдать: Гравий	-	0
+c039	day	3	DELIVER	minecraft:gravel	96	Сдать: Гравий	-	0
+c040	day	1	DELIVER	minecraft:clay_ball	16	Сдать: Глина	-	0
+c041	day	2	DELIVER	minecraft:clay_ball	48	Сдать: Глина	-	0
+c042	day	3	DELIVER	minecraft:clay_ball	96	Сдать: Глина	-	0
+c043	day	1	DELIVER	minecraft:wheat	16	Сдать: Пшеница	-	0
+c044	day	2	DELIVER	minecraft:wheat	48	Сдать: Пшеница	-	0
+c045	day	3	DELIVER	minecraft:wheat	96	Сдать: Пшеница	-	0
+c046	day	1	DELIVER	minecraft:carrot	16	Сдать: Морковь	-	0
+c047	day	2	DELIVER	minecraft:carrot	48	Сдать: Морковь	-	0
+c048	day	3	DELIVER	minecraft:carrot	96	Сдать: Морковь	-	0
+c049	day	1	DELIVER	minecraft:potato	16	Сдать: Картофель	-	0
+c050	day	2	DELIVER	minecraft:potato	48	Сдать: Картофель	-	0
+c051	day	3	DELIVER	minecraft:potato	96	Сдать: Картофель	-	0
+c052	day	1	DELIVER	minecraft:sugar_cane	16	Сдать: Сахарный тростник	-	0
+c053	day	2	DELIVER	minecraft:sugar_cane	48	Сдать: Сахарный тростник	-	0
+c054	day	3	DELIVER	minecraft:sugar_cane	96	Сдать: Сахарный тростник	-	0
+c055	day	1	DELIVER	minecraft:pumpkin	8	Сдать: Тыквы	-	0
+c056	day	2	DELIVER	minecraft:pumpkin	24	Сдать: Тыквы	-	0
+c057	day	3	DELIVER	minecraft:pumpkin	48	Сдать: Тыквы	-	0
+c058	day	1	DELIVER	minecraft:cod	4	Сдать: Треска	-	0
+c059	day	2	DELIVER	minecraft:cod	12	Сдать: Треска	-	0
+c060	day	3	DELIVER	minecraft:cod	24	Сдать: Треска	-	0
+c061	day	1	DELIVER	minecraft:salmon	3	Сдать: Лосось	-	0
+c062	day	2	DELIVER	minecraft:salmon	8	Сдать: Лосось	-	0
+c063	day	3	DELIVER	minecraft:salmon	16	Сдать: Лосось	-	0
+c064	day	1	DELIVER	minecraft:apple	3	Сдать: Яблоки	-	0
+c065	day	2	DELIVER	minecraft:apple	8	Сдать: Яблоки	-	0
+c066	day	3	DELIVER	minecraft:apple	16	Сдать: Яблоки	-	0
+c067	day	1	DELIVER	minecraft:bread	8	Сдать: Хлеб	-	0
+c068	day	2	DELIVER	minecraft:bread	24	Сдать: Хлеб	-	0
+c069	day	3	DELIVER	minecraft:bread	48	Сдать: Хлеб	-	0
+c070	day	1	DELIVER	minecraft:cooked_beef	8	Сдать: Стейки	-	0
+c071	day	2	DELIVER	minecraft:cooked_beef	24	Сдать: Стейки	-	0
+c072	day	3	DELIVER	minecraft:cooked_beef	48	Сдать: Стейки	-	0
+c073	day	1	DELIVER	minecraft:leather	4	Сдать: Кожа	-	0
+c074	day	2	DELIVER	minecraft:leather	12	Сдать: Кожа	-	0
+c075	day	3	DELIVER	minecraft:leather	24	Сдать: Кожа	-	0
+c076	day	1	DELIVER	minecraft:white_wool	6	Сдать: Белая шерсть	-	0
+c077	day	2	DELIVER	minecraft:white_wool	18	Сдать: Белая шерсть	-	0
+c078	day	3	DELIVER	minecraft:white_wool	36	Сдать: Белая шерсть	-	0
+c079	day	1	WALK	-	300	Пройти пешком, блоков	-	0
+c080	day	1	WALK	-	600	Пройти пешком, блоков	-	0
+c081	day	2	WALK	-	1000	Пройти пешком, блоков	-	0
+c082	day	2	WALK	-	1500	Пройти пешком, блоков	-	0
+c083	day	3	WALK	-	2000	Пройти пешком, блоков	-	0
+c084	day	3	WALK	-	2500	Пройти пешком, блоков	-	0
+c085	day	1	KILL	any	3	Зачистить пещеры: убить враждебных мобов	-	0
+c086	day	2	KILL	any	8	Зачистить пещеры: убить враждебных мобов	-	0
+c087	day	3	KILL	any	16	Зачистить пещеры: убить враждебных мобов	-	0
+c088	day	1	DECOY	-	3	Отвлечь мобов снежками	-	0
+c089	day	2	DECOY	-	8	Отвлечь мобов снежками	-	0
+c090	day	3	DECOY	-	15	Отвлечь мобов снежками	-	0
+c091	night	1	KILL	minecraft:zombie	8	Охота: зомби	-	2
+c092	night	2	KILL	minecraft:zombie	20	Охота: зомби	-	5
+c093	night	3	KILL	minecraft:zombie	40	Охота: зомби	-	10
+c094	night	1	KILL	minecraft:skeleton	6	Охота: скелет	-	2
+c095	night	2	KILL	minecraft:skeleton	15	Охота: скелет	-	5
+c096	night	3	KILL	minecraft:skeleton	30	Охота: скелет	-	10
+c097	night	1	KILL	minecraft:spider	5	Охота: паук	-	2
+c098	night	2	KILL	minecraft:spider	12	Охота: паук	-	5
+c099	night	3	KILL	minecraft:spider	25	Охота: паук	-	10
+c100	night	1	KILL	minecraft:creeper	4	Охота: крипер	-	2
+c101	night	2	KILL	minecraft:creeper	10	Охота: крипер	-	5
+c102	night	3	KILL	minecraft:creeper	20	Охота: крипер	-	10
+c103	night	1	KILL	minecraft:enderman	1	Охота: эндермен	-	2
+c104	night	2	KILL	minecraft:enderman	4	Охота: эндермен	-	5
+c105	night	3	KILL	minecraft:enderman	8	Охота: эндермен	-	10
+c106	night	1	KILL	minecraft:witch	1	Охота: ведьма	-	2
+c107	night	2	KILL	minecraft:witch	2	Охота: ведьма	-	5
+c108	night	3	KILL	minecraft:witch	4	Охота: ведьма	-	10
+c109	night	1	KILL	minecraft:drowned	2	Охота: утопленник	-	2
+c110	night	2	KILL	minecraft:drowned	6	Охота: утопленник	-	5
+c111	night	3	KILL	minecraft:drowned	12	Охота: утопленник	-	10
+c112	night	1	KILL	minecraft:husk	3	Охота: кадавр	-	2
+c113	night	2	KILL	minecraft:husk	8	Охота: кадавр	-	5
+c114	night	3	KILL	minecraft:husk	16	Охота: кадавр	-	10
+c115	night	1	KILL	minecraft:stray	2	Охота: зимогор	-	2
+c116	night	2	KILL	minecraft:stray	6	Охота: зимогор	-	5
+c117	night	3	KILL	minecraft:stray	12	Охота: зимогор	-	10
+c118	night	1	KILL	minecraft:slime	3	Охота: слизень	-	2
+c119	night	2	KILL	minecraft:slime	10	Охота: слизень	-	5
+c120	night	3	KILL	minecraft:slime	20	Охота: слизень	-	10
+c121	night	1	KILL	minecraft:cave_spider	2	Охота: пещерный паук	-	2
+c122	night	2	KILL	minecraft:cave_spider	6	Охота: пещерный паук	-	5
+c123	night	3	KILL	minecraft:cave_spider	12	Охота: пещерный паук	-	10
+c124	night	1	KILL	minecraft:phantom	1	Охота: фантом	-	2
+c125	night	2	KILL	minecraft:phantom	3	Охота: фантом	-	5
+c126	night	3	KILL	minecraft:phantom	6	Охота: фантом	-	10
+c127	night	1	KILL	minecraft:zombie_villager	1	Охота: зомби-житель	-	2
+c128	night	2	KILL	minecraft:zombie_villager	2	Охота: зомби-житель	-	5
+c129	night	3	KILL	minecraft:zombie_villager	4	Охота: зомби-житель	-	10
+c130	night	1	KILL	minecraft:bogged	2	Охота: болотный скелет	-	2
+c131	night	2	KILL	minecraft:bogged	5	Охота: болотный скелет	-	5
+c132	night	3	KILL	minecraft:bogged	10	Охота: болотный скелет	-	10
+c133	night	1	KILL	any	10	Убить любых враждебных мобов	-	2
+c134	night	2	KILL	any	30	Убить любых враждебных мобов	-	5
+c135	night	3	KILL	any	60	Убить любых враждебных мобов	-	10
+c136	night	1	BOW	any	3	Из лука или арбалета: любые мобы	-	2
+c137	night	2	BOW	any	8	Из лука или арбалета: любые мобы	-	5
+c138	night	3	BOW	any	16	Из лука или арбалета: любые мобы	-	10
+c139	night	1	BOW	minecraft:zombie	3	Из лука или арбалета: зомби	-	2
+c140	night	2	BOW	minecraft:zombie	8	Из лука или арбалета: зомби	-	5
+c141	night	3	BOW	minecraft:zombie	16	Из лука или арбалета: зомби	-	10
+c142	night	1	BOW	minecraft:skeleton	3	Из лука или арбалета: скелеты	-	2
+c143	night	2	BOW	minecraft:skeleton	8	Из лука или арбалета: скелеты	-	5
+c144	night	3	BOW	minecraft:skeleton	16	Из лука или арбалета: скелеты	-	10
+c145	night	1	BOW	minecraft:spider	3	Из лука или арбалета: пауки	-	2
+c146	night	2	BOW	minecraft:spider	8	Из лука или арбалета: пауки	-	5
+c147	night	3	BOW	minecraft:spider	16	Из лука или арбалета: пауки	-	10
+c148	night	1	BOW	minecraft:creeper	3	Из лука или арбалета: криперы	-	2
+c149	night	2	BOW	minecraft:creeper	8	Из лука или арбалета: криперы	-	5
+c150	night	3	BOW	minecraft:creeper	16	Из лука или арбалета: криперы	-	10
+c151	night	1	AXE	any	3	Топором: любые мобы	-	2
+c152	night	2	AXE	any	8	Топором: любые мобы	-	5
+c153	night	3	AXE	any	16	Топором: любые мобы	-	10
+c154	night	1	AXE	minecraft:zombie	3	Топором: зомби	-	2
+c155	night	2	AXE	minecraft:zombie	8	Топором: зомби	-	5
+c156	night	3	AXE	minecraft:zombie	16	Топором: зомби	-	10
+c157	night	1	AXE	minecraft:skeleton	3	Топором: скелеты	-	2
+c158	night	2	AXE	minecraft:skeleton	8	Топором: скелеты	-	5
+c159	night	3	AXE	minecraft:skeleton	16	Топором: скелеты	-	10
+c160	night	1	AXE	minecraft:spider	3	Топором: пауки	-	2
+c161	night	2	AXE	minecraft:spider	8	Топором: пауки	-	5
+c162	night	3	AXE	minecraft:spider	16	Топором: пауки	-	10
+c163	night	1	SWORD	any	5	Мечом: любые мобы	-	2
+c164	night	2	SWORD	any	12	Мечом: любые мобы	-	5
+c165	night	3	SWORD	any	24	Мечом: любые мобы	-	10
+c166	night	2	SWORD	minecraft:zombie	12	Мечом: зомби	-	5
+c167	night	3	SWORD	minecraft:zombie	24	Мечом: зомби	-	10
+c168	night	2	SWORD	minecraft:skeleton	12	Мечом: скелеты	-	5
+c169	night	3	SWORD	minecraft:skeleton	24	Мечом: скелеты	-	10
+c170	night	2	SWORD	minecraft:spider	12	Мечом: пауки	-	5
+c171	night	3	SWORD	minecraft:spider	24	Мечом: пауки	-	10
+c172	night	1	NOHIT	any	3	Убить подряд без урона	-	2
+c173	night	2	NOHIT	any	6	Убить подряд без урона	-	5
+c174	night	3	NOHIT	any	12	Убить подряд без урона	-	10
+c175	night	3	NOHIT	any	20	Убить подряд без урона	-	10
+c176	night	1	SNEAK	any	2	Убить крадучись	-	2
+c177	night	2	SNEAK	any	5	Убить крадучись	-	5
+c178	night	3	SNEAK	any	10	Убить крадучись	-	10
+c179	night	1	SURVIVE	any	1	Дожить до рассвета без смерти (убийства)	-	2
+c180	night	2	SURVIVE	any	15	Дожить до рассвета без смерти (убийства)	-	5
+c181	night	3	SURVIVE	any	30	Дожить до рассвета без смерти (убийства)	-	10
+c182	night	3	SURVIVE	any	50	Дожить до рассвета без смерти (убийства)	-	10
+c183	night	2	ROLE	commander	1	Победить командиров	-	5
+c184	night	3	ROLE	commander	2	Победить командиров	-	10
+c185	night	3	ROLE	commander	3	Победить командиров	-	10
+c186	night	2	ROLE	shaman	1	Победить шаманов	-	5
+c187	night	3	ROLE	shaman	2	Победить шаманов	-	10
+c188	night	3	ROLE	shaman	3	Победить шаманов	-	10
+c189	night	2	ROLE	shield	1	Победить щитоносцев	-	5
+c190	night	3	ROLE	shield	3	Победить щитоносцев	-	10
+c191	night	3	ROLE	shield	5	Победить щитоносцев	-	10
+c192	night	2	ROLE	courier	1	Поймать курьеров (золотая ночь)	-	5
+c193	night	3	ROLE	courier	2	Поймать курьеров (золотая ночь)	-	10
+c194	night	3	ROLE	boss	1	Победить владыку кровавой луны	-	10
+c195	night	1	TRAP	-	5	Поймать мобов в ловушки	-	2
+c196	night	2	TRAP	-	12	Поймать мобов в ловушки	-	5
+c197	night	3	TRAP	-	25	Поймать мобов в ловушки	-	10
+c198	night	1	DECOY	-	5	Заманить мобов приманкой	-	2
+c199	night	2	DECOY	-	15	Заманить мобов приманкой	-	5
+c200	night	3	DECOY	-	30	Заманить мобов приманкой	-	10
+c201	day	1	DELIVER	minecraft:iron_ingot	6	Сдать: Железные слитки	-	0
+c202	day	2	DELIVER	minecraft:iron_ingot	16	Сдать: Железные слитки	-	0
+c203	day	3	DELIVER	minecraft:iron_ingot	32	Сдать: Железные слитки	-	0
+c204	day	1	DELIVER	minecraft:gold_ingot	3	Сдать: Золотые слитки	-	0
+c205	day	2	DELIVER	minecraft:gold_ingot	10	Сдать: Золотые слитки	-	0
+c206	day	3	DELIVER	minecraft:gold_ingot	20	Сдать: Золотые слитки	-	0
+c207	day	1	DELIVER	minecraft:copper_ingot	12	Сдать: Медные слитки	-	0
+c208	day	2	DELIVER	minecraft:copper_ingot	32	Сдать: Медные слитки	-	0
+c209	day	3	DELIVER	minecraft:copper_ingot	64	Сдать: Медные слитки	-	0
+c210	day	1	DELIVER	minecraft:charcoal	12	Сдать: Древесный уголь	-	0
+c211	day	2	DELIVER	minecraft:charcoal	32	Сдать: Древесный уголь	-	0
+c212	day	3	DELIVER	minecraft:charcoal	64	Сдать: Древесный уголь	-	0
+c213	day	1	DELIVER	minecraft:flint	6	Сдать: Кремень	-	0
+c214	day	2	DELIVER	minecraft:flint	16	Сдать: Кремень	-	0
+c215	day	3	DELIVER	minecraft:flint	32	Сдать: Кремень	-	0
+c216	day	1	DELIVER	minecraft:bone	8	Сдать: Кости	-	0
+c217	day	2	DELIVER	minecraft:bone	20	Сдать: Кости	-	0
+c218	day	3	DELIVER	minecraft:bone	40	Сдать: Кости	-	0
+c219	day	1	DELIVER	minecraft:rotten_flesh	12	Сдать: Гнилая плоть	-	0
+c220	day	2	DELIVER	minecraft:rotten_flesh	32	Сдать: Гнилая плоть	-	0
+c221	day	3	DELIVER	minecraft:rotten_flesh	64	Сдать: Гнилая плоть	-	0
+c222	day	1	DELIVER	minecraft:string	8	Сдать: Нити	-	0
+c223	day	2	DELIVER	minecraft:string	20	Сдать: Нити	-	0
+c224	day	3	DELIVER	minecraft:string	40	Сдать: Нити	-	0
+c225	day	1	DELIVER	minecraft:gunpowder	4	Сдать: Порох	-	0
+c226	day	2	DELIVER	minecraft:gunpowder	12	Сдать: Порох	-	0
+c227	day	3	DELIVER	minecraft:gunpowder	24	Сдать: Порох	-	0
+c228	day	1	DELIVER	minecraft:spider_eye	3	Сдать: Паучьи глаза	-	0
+c229	day	2	DELIVER	minecraft:spider_eye	8	Сдать: Паучьи глаза	-	0
+c230	day	3	DELIVER	minecraft:spider_eye	16	Сдать: Паучьи глаза	-	0
+c231	day	1	DELIVER	minecraft:feather	8	Сдать: Перья	-	0
+c232	day	2	DELIVER	minecraft:feather	20	Сдать: Перья	-	0
+c233	day	3	DELIVER	minecraft:feather	40	Сдать: Перья	-	0
+c234	day	1	DELIVER	minecraft:egg	6	Сдать: Яйца	-	0
+c235	day	2	DELIVER	minecraft:egg	12	Сдать: Яйца	-	0
+c236	day	3	DELIVER	minecraft:egg	16	Сдать: Яйца	-	0
+c237	day	1	DELIVER	minecraft:paper	12	Сдать: Бумага	-	0
+c238	day	2	DELIVER	minecraft:paper	32	Сдать: Бумага	-	0
+c239	day	3	DELIVER	minecraft:paper	64	Сдать: Бумага	-	0
+c240	day	1	DELIVER	minecraft:bamboo	16	Сдать: Бамбук	-	0
+c241	day	2	DELIVER	minecraft:bamboo	48	Сдать: Бамбук	-	0
+c242	day	3	DELIVER	minecraft:bamboo	96	Сдать: Бамбук	-	0
+c243	day	1	DELIVER	minecraft:kelp	12	Сдать: Ламинария	-	0
+c244	day	2	DELIVER	minecraft:kelp	32	Сдать: Ламинария	-	0
+c245	day	3	DELIVER	minecraft:kelp	64	Сдать: Ламинария	-	0
+c246	day	1	DELIVER	minecraft:cactus	8	Сдать: Кактусы	-	0
+c247	day	2	DELIVER	minecraft:cactus	24	Сдать: Кактусы	-	0
+c248	day	3	DELIVER	minecraft:cactus	48	Сдать: Кактусы	-	0
+c249	day	1	DELIVER	minecraft:melon_slice	12	Сдать: Ломтики арбуза	-	0
+c250	day	2	DELIVER	minecraft:melon_slice	32	Сдать: Ломтики арбуза	-	0
+c251	day	3	DELIVER	minecraft:melon_slice	64	Сдать: Ломтики арбуза	-	0
+c252	day	1	DELIVER	minecraft:sweet_berries	8	Сдать: Сладкие ягоды	-	0
+c253	day	2	DELIVER	minecraft:sweet_berries	24	Сдать: Сладкие ягоды	-	0
+c254	day	3	DELIVER	minecraft:sweet_berries	48	Сдать: Сладкие ягоды	-	0
+c255	day	1	DELIVER	minecraft:beetroot	8	Сдать: Свёкла	-	0
+c256	day	2	DELIVER	minecraft:beetroot	24	Сдать: Свёкла	-	0
+c257	day	3	DELIVER	minecraft:beetroot	48	Сдать: Свёкла	-	0
+c258	day	1	DELIVER	minecraft:cooked_porkchop	6	Сдать: Жареная свинина	-	0
+c259	day	2	DELIVER	minecraft:cooked_porkchop	16	Сдать: Жареная свинина	-	0
+c260	day	3	DELIVER	minecraft:cooked_porkchop	32	Сдать: Жареная свинина	-	0
+c261	day	1	DELIVER	minecraft:cooked_chicken	6	Сдать: Жареная курятина	-	0
+c262	day	2	DELIVER	minecraft:cooked_chicken	16	Сдать: Жареная курятина	-	0
+c263	day	3	DELIVER	minecraft:cooked_chicken	32	Сдать: Жареная курятина	-	0
+c264	day	1	DELIVER	minecraft:cooked_mutton	6	Сдать: Жареная баранина	-	0
+c265	day	2	DELIVER	minecraft:cooked_mutton	16	Сдать: Жареная баранина	-	0
+c266	day	3	DELIVER	minecraft:cooked_mutton	32	Сдать: Жареная баранина	-	0
+c267	day	1	DELIVER	minecraft:baked_potato	8	Сдать: Печёный картофель	-	0
+c268	day	2	DELIVER	minecraft:baked_potato	24	Сдать: Печёный картофель	-	0
+c269	day	3	DELIVER	minecraft:baked_potato	48	Сдать: Печёный картофель	-	0
+c270	day	1	DELIVER	minecraft:stone	32	Сдать: Камень	-	0
+c271	day	2	DELIVER	minecraft:stone	96	Сдать: Камень	-	0
+c272	day	3	DELIVER	minecraft:stone	192	Сдать: Камень	-	0
+c273	day	1	DELIVER	minecraft:cobbled_deepslate	32	Сдать: Колотый глубинный сланец	-	0
+c274	day	2	DELIVER	minecraft:cobbled_deepslate	96	Сдать: Колотый глубинный сланец	-	0
+c275	day	3	DELIVER	minecraft:cobbled_deepslate	192	Сдать: Колотый глубинный сланец	-	0
+c276	day	1	DELIVER	minecraft:granite	24	Сдать: Гранит	-	0
+c277	day	2	DELIVER	minecraft:granite	64	Сдать: Гранит	-	0
+c278	day	3	DELIVER	minecraft:granite	128	Сдать: Гранит	-	0
+c279	day	1	DELIVER	minecraft:andesite	24	Сдать: Андезит	-	0
+c280	day	2	DELIVER	minecraft:andesite	64	Сдать: Андезит	-	0
+c281	day	3	DELIVER	minecraft:andesite	128	Сдать: Андезит	-	0
+c282	day	1	DELIVER	minecraft:acacia_log	16	Сдать: Брёвна акации	-	0
+c283	day	2	DELIVER	minecraft:acacia_log	48	Сдать: Брёвна акации	-	0
+c284	day	3	DELIVER	minecraft:acacia_log	96	Сдать: Брёвна акации	-	0
+c285	day	1	DELIVER	minecraft:dark_oak_log	16	Сдать: Брёвна тёмного дуба	-	0
+c286	day	2	DELIVER	minecraft:dark_oak_log	48	Сдать: Брёвна тёмного дуба	-	0
+c287	day	3	DELIVER	minecraft:dark_oak_log	96	Сдать: Брёвна тёмного дуба	-	0
+c288	day	1	DELIVER	minecraft:obsidian	2	Сдать: Обсидиан	-	0
+c289	day	2	DELIVER	minecraft:obsidian	6	Сдать: Обсидиан	-	0
+c290	day	3	DELIVER	minecraft:obsidian	12	Сдать: Обсидиан	-	0
+c291	day	1	KILL	minecraft:zombie	3	Зачистить пещеры: зомби	-	0
+c292	day	2	KILL	minecraft:zombie	8	Зачистить пещеры: зомби	-	0
+c293	day	3	KILL	minecraft:zombie	15	Зачистить пещеры: зомби	-	0
+c294	day	1	KILL	minecraft:skeleton	3	Зачистить пещеры: скелеты	-	0
+c295	day	2	KILL	minecraft:skeleton	8	Зачистить пещеры: скелеты	-	0
+c296	day	3	KILL	minecraft:skeleton	15	Зачистить пещеры: скелеты	-	0
+c297	day	1	WALK	-	450	Пройти пешком, блоков	-	0
+c298	day	2	WALK	-	1250	Пройти пешком, блоков	-	0
+c299	day	3	WALK	-	1750	Пройти пешком, блоков	-	0
+c300	day	3	WALK	-	2250	Пройти пешком, блоков	-	0
+c301	night	1	KILL	minecraft:zombie,minecraft:husk,minecraft:zombie_villager	12	Охота: вся орда зомби	-	2
+c302	night	2	KILL	minecraft:zombie,minecraft:husk,minecraft:zombie_villager	28	Охота: вся орда зомби	-	5
+c303	night	3	KILL	minecraft:zombie,minecraft:husk,minecraft:zombie_villager	50	Охота: вся орда зомби	-	10
+c304	night	1	KILL	minecraft:skeleton,minecraft:stray,minecraft:bogged	9	Охота: все виды скелетов	-	2
+c305	night	2	KILL	minecraft:skeleton,minecraft:stray,minecraft:bogged	22	Охота: все виды скелетов	-	5
+c306	night	3	KILL	minecraft:skeleton,minecraft:stray,minecraft:bogged	42	Охота: все виды скелетов	-	10
+c307	night	1	KILL	minecraft:spider,minecraft:cave_spider	8	Охота: все виды пауков	-	2
+c308	night	2	KILL	minecraft:spider,minecraft:cave_spider	18	Охота: все виды пауков	-	5
+c309	night	3	KILL	minecraft:spider,minecraft:cave_spider	34	Охота: все виды пауков	-	10
+c310	night	1	BOW	minecraft:husk	3	Из лука или арбалета: кадавры	-	2
+c311	night	2	BOW	minecraft:husk	7	Из лука или арбалета: кадавры	-	5
+c312	night	3	BOW	minecraft:husk	14	Из лука или арбалета: кадавры	-	10
+c313	night	1	BOW	minecraft:stray	2	Из лука или арбалета: зимогоры	-	2
+c314	night	2	BOW	minecraft:stray	5	Из лука или арбалета: зимогоры	-	5
+c315	night	3	BOW	minecraft:stray	10	Из лука или арбалета: зимогоры	-	10
+c316	night	1	BOW	minecraft:drowned	2	Из лука или арбалета: утопленники	-	2
+c317	night	2	BOW	minecraft:drowned	5	Из лука или арбалета: утопленники	-	5
+c318	night	3	BOW	minecraft:drowned	10	Из лука или арбалета: утопленники	-	10
+c319	night	1	BOW	minecraft:witch	1	Из лука или арбалета: ведьмы	-	2
+c320	night	2	BOW	minecraft:witch	2	Из лука или арбалета: ведьмы	-	5
+c321	night	3	BOW	minecraft:witch	4	Из лука или арбалета: ведьмы	-	10
+c322	night	1	BOW	minecraft:phantom	1	Из лука или арбалета: фантомы	-	2
+c323	night	2	BOW	minecraft:phantom	3	Из лука или арбалета: фантомы	-	5
+c324	night	3	BOW	minecraft:phantom	5	Из лука или арбалета: фантомы	-	10
+c325	night	1	BOW	minecraft:zombie,minecraft:husk,minecraft:zombie_villager	5	Из лука или арбалета: вся орда зомби	-	2
+c326	night	2	BOW	minecraft:zombie,minecraft:husk,minecraft:zombie_villager	12	Из лука или арбалета: вся орда зомби	-	5
+c327	night	3	BOW	minecraft:zombie,minecraft:husk,minecraft:zombie_villager	24	Из лука или арбалета: вся орда зомби	-	10
+c328	night	1	AXE	minecraft:husk	3	Топором: кадавры	-	2
+c329	night	2	AXE	minecraft:husk	7	Топором: кадавры	-	5
+c330	night	3	AXE	minecraft:husk	14	Топором: кадавры	-	10
+c331	night	1	AXE	minecraft:stray	2	Топором: зимогоры	-	2
+c332	night	2	AXE	minecraft:stray	5	Топором: зимогоры	-	5
+c333	night	3	AXE	minecraft:stray	10	Топором: зимогоры	-	10
+c334	night	1	AXE	minecraft:drowned	2	Топором: утопленники	-	2
+c335	night	2	AXE	minecraft:drowned	5	Топором: утопленники	-	5
+c336	night	3	AXE	minecraft:drowned	10	Топором: утопленники	-	10
+c337	night	1	AXE	minecraft:creeper	2	Топором: криперы	-	2
+c338	night	2	AXE	minecraft:creeper	6	Топором: криперы	-	5
+c339	night	3	AXE	minecraft:creeper	12	Топором: криперы	-	10
+c340	night	1	AXE	minecraft:witch	1	Топором: ведьмы	-	2
+c341	night	2	AXE	minecraft:witch	2	Топором: ведьмы	-	5
+c342	night	3	AXE	minecraft:witch	4	Топором: ведьмы	-	10
+c343	night	1	AXE	minecraft:cave_spider	2	Топором: пещерные пауки	-	2
+c344	night	2	AXE	minecraft:cave_spider	5	Топором: пещерные пауки	-	5
+c345	night	3	AXE	minecraft:cave_spider	10	Топором: пещерные пауки	-	10
+c346	night	1	SWORD	minecraft:husk	3	Мечом: кадавры	-	2
+c347	night	2	SWORD	minecraft:husk	7	Мечом: кадавры	-	5
+c348	night	3	SWORD	minecraft:husk	14	Мечом: кадавры	-	10
+c349	night	1	SWORD	minecraft:stray	2	Мечом: зимогоры	-	2
+c350	night	2	SWORD	minecraft:stray	5	Мечом: зимогоры	-	5
+c351	night	3	SWORD	minecraft:stray	10	Мечом: зимогоры	-	10
+c352	night	1	SWORD	minecraft:drowned	2	Мечом: утопленники	-	2
+c353	night	2	SWORD	minecraft:drowned	5	Мечом: утопленники	-	5
+c354	night	3	SWORD	minecraft:drowned	10	Мечом: утопленники	-	10
+c355	night	1	SWORD	minecraft:creeper	2	Мечом: криперы	-	2
+c356	night	2	SWORD	minecraft:creeper	6	Мечом: криперы	-	5
+c357	night	3	SWORD	minecraft:creeper	12	Мечом: криперы	-	10
+c358	night	1	SWORD	minecraft:cave_spider	2	Мечом: пещерные пауки	-	2
+c359	night	2	SWORD	minecraft:cave_spider	5	Мечом: пещерные пауки	-	5
+c360	night	3	SWORD	minecraft:cave_spider	10	Мечом: пещерные пауки	-	10
+c361	night	1	SWORD	minecraft:witch	1	Мечом: ведьмы	-	2
+c362	night	2	SWORD	minecraft:witch	2	Мечом: ведьмы	-	5
+c363	night	3	SWORD	minecraft:witch	4	Мечом: ведьмы	-	10
+c364	night	1	SWORD	minecraft:enderman	1	Мечом: эндермены	-	2
+c365	night	2	SWORD	minecraft:enderman	3	Мечом: эндермены	-	5
+c366	night	3	SWORD	minecraft:enderman	6	Мечом: эндермены	-	10
+c367	night	1	SNEAK	minecraft:zombie	1	Крадучись: зомби	-	2
+c368	night	2	SNEAK	minecraft:zombie	4	Крадучись: зомби	-	5
+c369	night	3	SNEAK	minecraft:zombie	8	Крадучись: зомби	-	10
+c370	night	1	SNEAK	minecraft:skeleton	1	Крадучись: скелеты	-	2
+c371	night	2	SNEAK	minecraft:skeleton	4	Крадучись: скелеты	-	5
+c372	night	3	SNEAK	minecraft:skeleton	8	Крадучись: скелеты	-	10
+c373	night	1	SNEAK	minecraft:spider	1	Крадучись: пауки	-	2
+c374	night	2	SNEAK	minecraft:spider	4	Крадучись: пауки	-	5
+c375	night	3	SNEAK	minecraft:spider	8	Крадучись: пауки	-	10
+c376	night	1	SNEAK	minecraft:creeper	1	Крадучись: криперы	-	2
+c377	night	2	SNEAK	minecraft:creeper	4	Крадучись: криперы	-	5
+c378	night	3	SNEAK	minecraft:creeper	8	Крадучись: криперы	-	10
+c379	night	1	SNEAK	minecraft:husk	1	Крадучись: кадавры	-	2
+c380	night	2	SNEAK	minecraft:husk	4	Крадучись: кадавры	-	5
+c381	night	3	SNEAK	minecraft:husk	8	Крадучись: кадавры	-	10
+c382	night	1	NOHIT	minecraft:zombie	3	Подряд без урона: зомби	-	2
+c383	night	2	NOHIT	minecraft:zombie	6	Подряд без урона: зомби	-	5
+c384	night	3	NOHIT	minecraft:zombie	10	Подряд без урона: зомби	-	10
+c385	night	1	NOHIT	minecraft:skeleton	3	Подряд без урона: скелеты	-	2
+c386	night	2	NOHIT	minecraft:skeleton	6	Подряд без урона: скелеты	-	5
+c387	night	3	NOHIT	minecraft:skeleton	10	Подряд без урона: скелеты	-	10
+c388	night	1	NOHIT	minecraft:spider	3	Подряд без урона: пауки	-	2
+c389	night	2	NOHIT	minecraft:spider	6	Подряд без урона: пауки	-	5
+c390	night	3	NOHIT	minecraft:spider	10	Подряд без урона: пауки	-	10
+c391	night	1	SURVIVE	minecraft:zombie	8	Дожить до рассвета (убито зомби)	-	2
+c392	night	2	SURVIVE	minecraft:zombie	18	Дожить до рассвета (убито зомби)	-	5
+c393	night	3	SURVIVE	minecraft:zombie	32	Дожить до рассвета (убито зомби)	-	10
+c394	night	1	SURVIVE	minecraft:skeleton	6	Дожить до рассвета (убито скелетов)	-	2
+c395	night	2	SURVIVE	minecraft:skeleton	14	Дожить до рассвета (убито скелетов)	-	5
+c396	night	3	SURVIVE	minecraft:skeleton	24	Дожить до рассвета (убито скелетов)	-	10
+c397	night	1	ROLE	thief	1	Поймать воров (ночь воров)	-	2
+c398	night	2	ROLE	thief	3	Поймать воров (ночь воров)	-	5
+c399	night	3	ROLE	thief	5	Поймать воров (ночь воров)	-	10
+c400	night	1	TRAP	-	8	Поймать мобов в ловушки	-	2

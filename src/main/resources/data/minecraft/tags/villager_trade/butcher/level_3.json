@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:butcher/3_1",
+    "tacticalmobs:butcher/3_2",
+    "tacticalmobs:butcher/3_3",
+    "tacticalmobs:butcher/3_4",
+    "tacticalmobs:butcher/3_tonic_heart"
+  ]
+}

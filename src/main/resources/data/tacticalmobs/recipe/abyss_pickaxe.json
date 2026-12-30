@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_pickaxe",
+    "tacticalmobs:void_core",
+    "tacticalmobs:lunar_shard",
+    "minecraft:crying_obsidian",
+    "minecraft:crying_obsidian",
+    "minecraft:sculk_catalyst"
+  ],
+  "result": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "abyss_pickaxe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Кирка бездны",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Быстро добывает обсидиан",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:abyss_pickaxe",
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "minecraft:obsidian",
+            "speed": 45.0,
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "#minecraft:incorrect_for_diamond_tool",
+            "correct_for_drops": false
+          },
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "speed": 8.0,
+            "correct_for_drops": true
+          }
+        ],
+        "damage_per_block": 1
+      }
+    }
+  }
+}

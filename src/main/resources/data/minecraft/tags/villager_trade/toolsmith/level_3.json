@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:toolsmith/3_1",
+    "tacticalmobs:toolsmith/3_2",
+    "tacticalmobs:toolsmith/3_3",
+    "tacticalmobs:toolsmith/3_4",
+    "tacticalmobs:toolsmith/3_miner_pick"
+  ]
+}

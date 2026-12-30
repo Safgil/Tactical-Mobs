@@ -1,0 +1,50 @@
+{
+  "structures": [
+    {
+      "structure": "tacticalmobs:black_citadel",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:necro_catacombs",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:war_arena",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:dwarf_forge",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:copper_workshop",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:pale_manor",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:tide_sanctum",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:deep_vault",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:blaze_bastion",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:soul_spire",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 90,
+    "separation": 32,
+    "salt": 753857
+  }
+}

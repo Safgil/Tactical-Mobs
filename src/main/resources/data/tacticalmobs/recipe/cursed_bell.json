@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:part_bellringer",
+    "minecraft:bell",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "tacticalmobs:ember_ruby",
+    "minecraft:soul_soil",
+    "minecraft:soul_soil",
+    "minecraft:soul_soil",
+    "minecraft:rotten_flesh",
+    "minecraft:rotten_flesh"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "cursed_bell"
+      },
+      "minecraft:custom_name": {
+        "translate": "Проклятый колокольчик",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Волна мобов за добычу",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:cursed_bell",
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

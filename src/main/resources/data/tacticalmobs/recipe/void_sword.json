@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "tacticalmobs:void_core",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:ender_eye"
+  ],
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "void_sword"
+      },
+      "minecraft:custom_name": {
+        "translate": "Меч пустоты",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Лечит за убийства",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:void_sword"
+    }
+  }
+}

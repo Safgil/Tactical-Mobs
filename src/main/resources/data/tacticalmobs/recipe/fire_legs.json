@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_leggings",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:nether_brick",
+    "minecraft:nether_brick",
+    "minecraft:nether_brick"
+  ],
+  "result": {
+    "id": "minecraft:iron_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "fire_legs"
+      },
+      "minecraft:custom_name": {
+        "translate": "Огнеупорные поножи",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Против огня и лавы",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "В огне и лаве ты быстрее",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:fire_protection": 4,
+        "minecraft:unbreaking": 2
+      }
+    }
+  }
+}

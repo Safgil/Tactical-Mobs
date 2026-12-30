@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tacticalmobs:shadow_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tacticalmobs:shadow_armor"
+      }
+    ]
+  }
+}

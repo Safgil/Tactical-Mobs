@@ -1,0 +1,39 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 24
+  },
+  "gives": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ranger_bow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лук следопыта",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Мощный выстрел",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Чем дальше цель, тем больнее (до +30%%)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "minecraft:punch": 1
+      }
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

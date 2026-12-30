@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:tripwire_hook",
+    "tacticalmobs:storm_crystal",
+    "minecraft:iron_chain",
+    "minecraft:iron_chain",
+    "minecraft:lead"
+  ],
+  "result": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "grapple"
+      },
+      "minecraft:custom_name": {
+        "translate": "Крюк-кошка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Подтягивает",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:grapple"
+    }
+  }
+}

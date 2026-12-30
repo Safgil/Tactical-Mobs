@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:sea_spear",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "minecraft:lead",
+    "minecraft:feather"
+  ],
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_spear"
+      },
+      "minecraft:custom_name": {
+        "translate": "Копьё охотника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Метается и возвращается",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:hunter_spear",
+      "minecraft:enchantments": {
+        "minecraft:loyalty": 3
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

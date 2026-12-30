@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:part_guardian",
+    "minecraft:netherite_sword",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "minecraft:ender_eye",
+    "minecraft:ender_eye",
+    "minecraft:crying_obsidian"
+  ],
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "dimension_blade"
+      },
+      "minecraft:custom_name": {
+        "translate": "Клинок измерений",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: разлом",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:dimension_blade"
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

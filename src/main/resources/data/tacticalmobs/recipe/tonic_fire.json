@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:magma_cream",
+    "minecraft:blaze_powder",
+    "minecraft:crimson_fungus",
+    "minecraft:crimson_fungus"
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "tonic_fire"
+      },
+      "minecraft:custom_name": {
+        "translate": "Саламандровый чай",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Огнестойкость 5 мин, сила 1 мин",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "minecraft:fire_resistance",
+            "duration": 6000,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:strength",
+            "duration": 1200,
+            "amplifier": 0
+          }
+        ]
+      }
+    }
+  }
+}

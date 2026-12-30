@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_helmet",
+    "tacticalmobs:void_core",
+    "tacticalmobs:life_amber",
+    "minecraft:rabbit_foot",
+    "minecraft:fermented_spider_eye"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "bad_luck_hat"
+      },
+      "minecraft:custom_name": {
+        "translate": "Шапка невезения",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Проклятия и удача",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:bad_luck_hat"
+    }
+  }
+}

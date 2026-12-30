@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:dispenser",
+    "minecraft:potato",
+    "minecraft:potato",
+    "minecraft:potato",
+    "tacticalmobs:ember_ruby",
+    "minecraft:iron_block",
+    "minecraft:flint_and_steel"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "potato_cannon"
+      },
+      "minecraft:custom_name": {
+        "translate": "Картофельная пушка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Стреляет картошкой из инвентаря",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:potato_cannon",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

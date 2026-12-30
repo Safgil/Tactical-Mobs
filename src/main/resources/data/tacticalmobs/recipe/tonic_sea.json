@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:kelp",
+    "minecraft:kelp",
+    "minecraft:kelp",
+    "minecraft:pufferfish",
+    "minecraft:prismarine_crystals"
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "tonic_sea"
+      },
+      "minecraft:custom_name": {
+        "translate": "Морская соль",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Дыхание и быстрое плавание, 8 мин",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "minecraft:water_breathing",
+            "duration": 9600,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:dolphins_grace",
+            "duration": 9600,
+            "amplifier": 0
+          }
+        ]
+      }
+    }
+  }
+}

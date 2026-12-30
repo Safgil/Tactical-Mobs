@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:netherite_boots",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:void_core",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod"
+  ],
+  "result": {
+    "id": "minecraft:netherite_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "phoenix_armor_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапоги феникса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "-10%% урона от огня",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: спасает от смерти (10 мин), поджигает атакующих",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:phoenix_armor_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tacticalmobs:phoenix_armor"
+      }
+    }
+  }
+}

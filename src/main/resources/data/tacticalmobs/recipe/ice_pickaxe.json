@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_pickaxe",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:blue_ice",
+    "minecraft:powder_snow_bucket"
+  ],
+  "result": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ice_pickaxe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Ледяная кирка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Замедляет мобов вокруг",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:ice_pickaxe"
+    }
+  }
+}

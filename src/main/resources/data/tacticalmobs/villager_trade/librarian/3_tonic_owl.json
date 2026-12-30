@@ -1,0 +1,44 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 8
+  },
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "tonic_owl"
+      },
+      "minecraft:custom_name": {
+        "translate": "Совиный эликсир",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ночное зрение и мягкое падение, 10 мин",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "minecraft:night_vision",
+            "duration": 12000,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:slow_falling",
+            "duration": 12000,
+            "amplifier": 0
+          }
+        ]
+      }
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

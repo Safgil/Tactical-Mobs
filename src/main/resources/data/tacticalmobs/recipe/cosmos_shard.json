@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:nether_star",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:void_core",
+    "tacticalmobs:life_amber",
+    "minecraft:spyglass"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "cosmos_shard"
+      },
+      "minecraft:custom_name": {
+        "translate": "Осколок мироздания",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Погода; вприсядку время суток",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:cosmos_shard",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:farmer/3_1",
+    "tacticalmobs:farmer/3_2",
+    "tacticalmobs:farmer/3_3",
+    "tacticalmobs:farmer/3_4",
+    "tacticalmobs:farmer/3_tonic_speed"
+  ]
+}

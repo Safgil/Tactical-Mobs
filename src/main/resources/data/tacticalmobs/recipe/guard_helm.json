@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_helmet",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:flint",
+    "minecraft:flint",
+    "minecraft:bell"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "guard_helm"
+      },
+      "minecraft:custom_name": {
+        "translate": "Шлем караульного",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Защита от стрел",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Присядь: враги вокруг подсвечиваются",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:projectile_protection": 4,
+        "minecraft:unbreaking": 2
+      }
+    }
+  }
+}

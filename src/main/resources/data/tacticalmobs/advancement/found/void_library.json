@@ -1,0 +1,35 @@
+{
+  "parent": "tacticalmobs:found/tier5",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": {
+      "translate": "Библиотека пустоты"
+    },
+    "description": {
+      "translate": "Найти: Библиотека пустоты"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "in": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:void_library"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

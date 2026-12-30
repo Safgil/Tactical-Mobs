@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tacticalmobs:berserker_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tacticalmobs:berserker_armor"
+      }
+    ]
+  }
+}

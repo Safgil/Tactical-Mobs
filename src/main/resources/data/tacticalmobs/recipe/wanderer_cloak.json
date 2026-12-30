@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:life_amber",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:white_wool"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "wanderer_cloak"
+      },
+      "minecraft:custom_name": {
+        "translate": "Плащ странника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "В левой руке: вдвое меньше урона от падения",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:wanderer_cloak",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

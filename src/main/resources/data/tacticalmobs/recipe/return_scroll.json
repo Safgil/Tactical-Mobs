@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:paper",
+    "tacticalmobs:lunar_shard",
+    "minecraft:ender_pearl",
+    "minecraft:ink_sac",
+    "minecraft:feather"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "return_scroll"
+      },
+      "minecraft:custom_name": {
+        "translate": "Свиток возвращения",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Телепорт домой",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:return_scroll",
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

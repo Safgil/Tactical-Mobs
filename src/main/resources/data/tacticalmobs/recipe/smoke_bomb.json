@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:lunar_shard",
+    "minecraft:gunpowder",
+    "minecraft:charcoal",
+    "minecraft:charcoal",
+    "minecraft:charcoal",
+    "minecraft:cobweb",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "smoke_bomb"
+      },
+      "minecraft:custom_name": {
+        "translate": "Дымовая бомба",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Дым, прячет от мобов",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:smoke_bomb",
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:carrot",
+    "minecraft:carrot",
+    "minecraft:carrot",
+    "minecraft:glow_berries",
+    "minecraft:glow_berries",
+    "minecraft:spider_eye"
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "tonic_owl"
+      },
+      "minecraft:custom_name": {
+        "translate": "Совиный эликсир",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ночное зрение и мягкое падение, 10 мин",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "minecraft:night_vision",
+            "duration": 12000,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:slow_falling",
+            "duration": 12000,
+            "amplifier": 0
+          }
+        ]
+      }
+    }
+  }
+}

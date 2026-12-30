@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chainmail_helmet",
+    "tacticalmobs:void_core",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:ink_sac"
+  ],
+  "result": {
+    "id": "minecraft:chainmail_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "shadow_armor_helmet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Шлем тени",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "С 2 частями: невидимость после убийства",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: удар из невидимости или приседа ×1,5 (8 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:shadow_armor_helmet",
+      "minecraft:equippable": {
+        "slot": "head"
+      }
+    }
+  }
+}

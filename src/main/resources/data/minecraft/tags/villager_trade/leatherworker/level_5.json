@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:leatherworker/5_1",
+    "tacticalmobs:leatherworker/5_2",
+    "tacticalmobs:leatherworker/5_3",
+    "tacticalmobs:leatherworker/5_4",
+    "tacticalmobs:leatherworker/5_war_drum"
+  ]
+}

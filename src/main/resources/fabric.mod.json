@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "tacticalmobs",
+  "version": "${version}",
+  "name": "Tactical Mobs",
+  "description": "Tactical AI for hostile mobs: sight through glass, hearing, parkour, pack tactics, retreat and more.",
+  "authors": ["Misha"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.tacticalmobs.TacticalMobs"],
+    "client": ["dev.tacticalmobs.client.TacticalMobsClient"],
+    "voicechat": ["dev.tacticalmobs.voicechat.TacticalVoicechatPlugin"]
+  },
+  "mixins": ["tacticalmobs.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "voicechat": "*"
+  }
+}

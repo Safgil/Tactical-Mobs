@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_chestplate",
+    "minecraft:prismarine_shard",
+    "minecraft:prismarine_shard",
+    "minecraft:prismarine_shard",
+    "minecraft:prismarine_shard",
+    "minecraft:cactus",
+    "minecraft:cactus",
+    "minecraft:cactus"
+  ],
+  "result": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "thorn_mail"
+      },
+      "minecraft:custom_name": {
+        "translate": "Колючая кираса",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ранит нападающих",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Нападающий слабеет",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:thorns": 3,
+        "minecraft:protection": 2
+      }
+    }
+  }
+}

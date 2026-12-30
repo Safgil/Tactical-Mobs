@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:prismarine_shard",
+    "minecraft:packed_ice",
+    "minecraft:packed_ice",
+    "minecraft:powder_snow_bucket",
+    "minecraft:gunpowder",
+    "minecraft:gunpowder",
+    "minecraft:snowball",
+    "minecraft:snowball"
+  ],
+  "result": {
+    "id": "minecraft:prismarine_shard",
+    "count": 2,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "frost_bomb"
+      },
+      "minecraft:custom_name": {
+        "translate": "Ледяная бомба",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: ранит и замедляет мобов вокруг",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

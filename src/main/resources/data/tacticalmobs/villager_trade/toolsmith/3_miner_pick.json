@@ -1,0 +1,39 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 24
+  },
+  "gives": {
+    "id": "minecraft:iron_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "miner_pick"
+      },
+      "minecraft:custom_name": {
+        "translate": "Кирка шахтёра",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Быстрая и прочная",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Камень иногда даёт спешку",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 4,
+        "minecraft:unbreaking": 3
+      }
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

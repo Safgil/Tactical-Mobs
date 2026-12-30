@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:frost_sapphire",
+    "minecraft:snow_block",
+    "minecraft:snow_block",
+    "minecraft:gunpowder",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "freeze_grenade"
+      },
+      "minecraft:custom_name": {
+        "translate": "Граната заморозки",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ледяной взрыв",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:freeze_grenade",
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

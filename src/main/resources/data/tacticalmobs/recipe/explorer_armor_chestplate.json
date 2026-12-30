@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_chestplate",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:life_amber",
+    "minecraft:bundle"
+  ],
+  "result": {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "explorer_armor_chestplate"
+      },
+      "minecraft:custom_name": {
+        "translate": "Нагрудник исследователя",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "С 2 частями: скорость и ночное зрение",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: спешка, высокий прыжок, быстрое плавание",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:explorer_armor_chestplate",
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tacticalmobs:explorer_armor"
+      }
+    }
+  }
+}

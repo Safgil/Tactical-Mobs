@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tacticalmobs:explorer_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tacticalmobs:explorer_armor"
+      }
+    ]
+  }
+}

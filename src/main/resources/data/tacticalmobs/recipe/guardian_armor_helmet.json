@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_helmet",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:storm_crystal",
+    "minecraft:lantern",
+    "minecraft:obsidian"
+  ],
+  "result": {
+    "id": "minecraft:iron_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "guardian_armor_helmet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Шлем стража",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "-12%% урона от взрывов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: присядь — защита тебе и союзникам рядом",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:guardian_armor_helmet",
+      "minecraft:equippable": {
+        "slot": "head"
+      }
+    }
+  }
+}

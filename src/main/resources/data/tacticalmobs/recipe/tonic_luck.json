@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:golden_carrot",
+    "minecraft:lily_of_the_valley",
+    "minecraft:lily_of_the_valley"
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "tonic_luck"
+      },
+      "minecraft:custom_name": {
+        "translate": "Глоток удачи",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Удача и скидки у жителей, 10 мин",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:potion_contents": {
+        "custom_effects": [
+          {
+            "id": "minecraft:luck",
+            "duration": 12000,
+            "amplifier": 0
+          },
+          {
+            "id": "minecraft:hero_of_the_village",
+            "duration": 12000,
+            "amplifier": 0
+          }
+        ]
+      }
+    }
+  }
+}

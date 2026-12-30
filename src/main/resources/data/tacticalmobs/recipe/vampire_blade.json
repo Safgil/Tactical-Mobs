@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "minecraft:ghast_tear",
+    "minecraft:ghast_tear",
+    "minecraft:redstone_block",
+    "minecraft:spider_eye",
+    "minecraft:spider_eye",
+    "minecraft:fermented_spider_eye"
+  ],
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "vampire_blade"
+      },
+      "minecraft:custom_name": {
+        "translate": "Клинок вампира",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Убийство лечит 2 сердца",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

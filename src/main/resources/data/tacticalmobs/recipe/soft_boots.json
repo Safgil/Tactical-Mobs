@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_boots",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "minecraft:hay_block"
+  ],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "soft_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Мягкие сапоги",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Гасят падение",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Шаги и падения почти не слышны мобам",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:feather_falling": 4,
+        "minecraft:soul_speed": 2
+      }
+    }
+  }
+}

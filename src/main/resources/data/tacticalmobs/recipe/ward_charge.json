@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:blaze_powder",
+    "minecraft:blaze_powder",
+    "minecraft:amethyst_shard",
+    "minecraft:amethyst_shard",
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:ender_pearl"
+  ],
+  "result": {
+    "id": "minecraft:echo_shard",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ward_charge"
+      },
+      "minecraft:custom_name": {
+        "translate": "Заряд оберега",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ по оберегу: +10 минут",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

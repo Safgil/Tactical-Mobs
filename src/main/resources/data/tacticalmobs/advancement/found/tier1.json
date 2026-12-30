@@ -1,0 +1,182 @@
+{
+  "parent": "tacticalmobs:found/any",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_log"
+    },
+    "title": {
+      "translate": "Обычные места"
+    },
+    "description": {
+      "translate": "Побывать во всех десяти постройках уровня 1"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "hunter_lodge": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:hunter_lodge"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fisher_shack": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:fisher_shack"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "abandoned_farm": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:abandoned_farm"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "traveler_camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:traveler_camp"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lumber_camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:lumber_camp"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "old_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:old_well"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "druid_circle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:druid_circle"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "swamp_stilts": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:swamp_stilts"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "snow_shelter": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:snow_shelter"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "nomad_tents": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:nomad_tents"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

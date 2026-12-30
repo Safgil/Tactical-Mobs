@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_boots",
+    "minecraft:slime_block",
+    "minecraft:slime_block",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:rabbit_foot"
+  ],
+  "result": {
+    "id": "minecraft:iron_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "jumper_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапоги прыгуна",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Высокий прыжок",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:jumper_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tacticalmobs:jumper_boots",
+        "equip_sound": "minecraft:item.armor.equip_iron"
+      }
+    }
+  }
+}

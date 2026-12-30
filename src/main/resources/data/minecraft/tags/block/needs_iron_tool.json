@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "tacticalmobs:lunar_ore",
+    "tacticalmobs:ruby_ore",
+    "tacticalmobs:storm_ore",
+    "tacticalmobs:sapphire_ore",
+    "tacticalmobs:void_ore",
+    "tacticalmobs:amber_ore"
+  ]
+}

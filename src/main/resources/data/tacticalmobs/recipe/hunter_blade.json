@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:emerald",
+    "minecraft:rabbit_foot",
+    "minecraft:lead"
+  ],
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_blade"
+      },
+      "minecraft:custom_name": {
+        "translate": "Клинок добытчика",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Больше добычи",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Убийство немного насыщает",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:looting": 3,
+        "minecraft:sharpness": 3
+      }
+    }
+  }
+}

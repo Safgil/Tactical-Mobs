@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 24
+  },
+  "gives": {
+    "id": "minecraft:nautilus_shell",
+    "count": 5
+  },
+  "max_uses": 3,
+  "reputation_discount": 0.05,
+  "xp": 30
+}

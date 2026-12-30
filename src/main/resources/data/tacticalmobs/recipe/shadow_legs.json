@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_leggings",
+    "minecraft:echo_shard",
+    "minecraft:white_wool",
+    "minecraft:white_wool",
+    "minecraft:white_wool",
+    "minecraft:ink_sac",
+    "minecraft:ink_sac"
+  ],
+  "result": {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "shadow_legs"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи тени",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Быстрый шаг вприсядку",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Присядь: 3 с невидимости (20 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:swift_sneak": 3,
+        "minecraft:protection": 3
+      }
+    }
+  }
+}

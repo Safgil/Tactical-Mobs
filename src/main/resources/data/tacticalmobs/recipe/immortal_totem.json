@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:life_amber",
+    "minecraft:turtle_scute",
+    "minecraft:turtle_scute",
+    "minecraft:golden_apple",
+    "minecraft:obsidian"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "immortal_totem"
+      },
+      "minecraft:custom_name": {
+        "translate": "Тотем бессмертного",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Сопротивление; при малом здоровье III (60 с)",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:immortal_totem",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:compass",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:map",
+    "minecraft:gold_block"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "treasure_compass"
+      },
+      "minecraft:custom_name": {
+        "translate": "Компас сокровищ",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Ищет сундуки",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:treasure_compass",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

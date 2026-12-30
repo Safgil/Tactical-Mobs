@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:crossbow",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:redstone_block",
+    "minecraft:tripwire_hook",
+    "minecraft:tripwire_hook"
+  ],
+  "result": {
+    "id": "minecraft:crossbow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "volley_crossbow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Залповый арбалет",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Три болта сразу",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Попадание ускоряет стрелка",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:multishot": 1,
+        "minecraft:quick_charge": 2
+      }
+    }
+  }
+}

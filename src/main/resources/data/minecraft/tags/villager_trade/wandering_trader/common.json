@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:wandering_trader/common_1",
+    "tacticalmobs:wandering_trader/common_2",
+    "tacticalmobs:wandering_trader/common_3",
+    "tacticalmobs:wandering_trader/common_4",
+    "tacticalmobs:wandering_trader/common_5",
+    "tacticalmobs:wandering_trader/common_6",
+    "tacticalmobs:wandering_trader/common_7",
+    "tacticalmobs:wandering_trader/common_8",
+    "tacticalmobs:wandering_trader/common_9",
+    "tacticalmobs:wandering_trader/common_10",
+    "tacticalmobs:wandering_trader/common_11",
+    "tacticalmobs:wandering_trader/common_12",
+    "tacticalmobs:wandering_trader/common_13",
+    "tacticalmobs:wandering_trader/common_14"
+  ]
+}

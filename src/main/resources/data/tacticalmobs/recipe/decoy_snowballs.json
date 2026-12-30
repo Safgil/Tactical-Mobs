@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:flint", "minecraft:stick"],
+  "result": { "id": "minecraft:snowball", "count": 4 }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:frost_sapphire",
+    "tacticalmobs:void_core",
+    "minecraft:clock",
+    "minecraft:cobweb",
+    "minecraft:cobweb",
+    "minecraft:cobweb"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "time_stop_watch"
+      },
+      "minecraft:custom_name": {
+        "translate": "Часы остановки",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Замедляет мобов",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:time_stop_watch",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:turtle_scute",
+    "minecraft:cobbled_deepslate",
+    "minecraft:cobbled_deepslate",
+    "minecraft:cobbled_deepslate"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "stone_skin_potion"
+      },
+      "minecraft:custom_name": {
+        "translate": "Зелье каменной кожи",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Сопротивление II и огнестойкость",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:stone_skin_potion",
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

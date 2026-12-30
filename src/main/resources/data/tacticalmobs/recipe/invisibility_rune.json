@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:void_core",
+    "tacticalmobs:lunar_shard",
+    "minecraft:fermented_spider_eye",
+    "minecraft:glass",
+    "minecraft:phantom_membrane",
+    "minecraft:deepslate"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "invisibility_rune"
+      },
+      "minecraft:custom_name": {
+        "translate": "Руна невидимости",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Невидимость",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:invisibility_rune",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

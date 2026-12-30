@@ -1,0 +1,50 @@
+{
+  "structures": [
+    {
+      "structure": "tacticalmobs:nightmare_throne",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:iron_kingdom",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:abyss_labyrinth",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:frost_palace",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:sun_tomb",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:colosseum",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:leviathan_wreck",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:infernal_cathedral",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:end_observatory",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:void_library",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 128,
+    "separation": 44,
+    "salt": 761776
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:wandering_trader/buying_1",
+    "tacticalmobs:wandering_trader/buying_2",
+    "tacticalmobs:wandering_trader/buying_3",
+    "tacticalmobs:wandering_trader/buying_4",
+    "tacticalmobs:wandering_trader/buying_5",
+    "tacticalmobs:wandering_trader/buying_6",
+    "tacticalmobs:wandering_trader/buying_7",
+    "tacticalmobs:wandering_trader/buying_8",
+    "tacticalmobs:wandering_trader/buying_9"
+  ]
+}

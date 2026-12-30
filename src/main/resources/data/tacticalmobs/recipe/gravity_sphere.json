@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "minecraft:heart_of_the_sea",
+    "minecraft:iron_block",
+    "minecraft:iron_block",
+    "minecraft:ender_eye"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "gravity_sphere"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сфера гравитации",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Притягивает мобов",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:gravity_sphere",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "minecraft:emerald_block",
+    "minecraft:emerald_block",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:flint",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "emerald_sword"
+      },
+      "minecraft:custom_name": {
+        "translate": "Изумрудный меч",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Урон по броне",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:emerald_sword"
+    }
+  }
+}

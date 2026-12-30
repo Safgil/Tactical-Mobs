@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chest",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:leather",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:string",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "traveler_backpack"
+      },
+      "minecraft:custom_name": {
+        "translate": "Рюкзак путешественника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "18 слотов",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:traveler_backpack",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

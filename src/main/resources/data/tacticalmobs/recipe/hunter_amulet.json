@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:life_amber",
+    "tacticalmobs:storm_crystal",
+    "minecraft:spyglass",
+    "minecraft:glow_berries",
+    "minecraft:glow_berries",
+    "minecraft:iron_chain"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_amulet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Амулет охотника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Подсветка мобов и +15%% урона по ним",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:hunter_amulet",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

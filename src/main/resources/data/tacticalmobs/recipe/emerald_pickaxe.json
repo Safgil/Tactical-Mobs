@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_pickaxe",
+    "minecraft:emerald_block",
+    "minecraft:emerald_block",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:moss_block"
+  ],
+  "result": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "emerald_pickaxe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Изумрудная кирка",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Иногда чинит себя",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:emerald_pickaxe"
+    }
+  }
+}

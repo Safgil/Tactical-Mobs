@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:tnt",
+    "minecraft:redstone_block",
+    "minecraft:note_block"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "instability_cube"
+      },
+      "minecraft:custom_name": {
+        "translate": "Куб нестабильности",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Случайный эффект",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:instability_cube",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

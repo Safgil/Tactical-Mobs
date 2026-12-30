@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:stick",
+    "minecraft:egg",
+    "minecraft:egg",
+    "minecraft:feather",
+    "minecraft:wheat_seeds",
+    "minecraft:wheat_seeds",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "chicken_staff"
+      },
+      "minecraft:custom_name": {
+        "translate": "Посох курицы",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Зовёт курицу-помощника на 30 секунд",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:chicken_staff",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

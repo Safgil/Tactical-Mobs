@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:goat_horn",
+    "minecraft:iron_block",
+    "minecraft:iron_block",
+    "minecraft:iron_block",
+    "minecraft:carved_pumpkin",
+    "minecraft:gold_block",
+    "minecraft:poppy"
+  ],
+  "result": {
+    "id": "minecraft:bone",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "golem_horn"
+      },
+      "minecraft:custom_name": {
+        "translate": "Рог стража",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: железный голем на минуту, 3 мин",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

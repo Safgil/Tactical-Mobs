@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:guard_totem",
+    "unique:part_necro",
+    "minecraft:totem_of_undying",
+    "minecraft:nether_star",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:frost_sapphire"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "absolute_totem"
+      },
+      "minecraft:custom_name": {
+        "translate": "Абсолютный тотем",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "В левой руке: все защиты сразу",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Спасения мода: не чаще раза в 5 минут",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:absolute_totem",
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

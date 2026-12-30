@@ -1,0 +1,39 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 22
+  },
+  "gives": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "undead_bane"
+      },
+      "minecraft:custom_name": {
+        "translate": "Гроза нежити",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Сильна против мертвецов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Убийство нежити лечит сердце",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:smite": 4,
+        "minecraft:unbreaking": 2
+      }
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "tacticalmobs:found/tier4",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": {
+      "translate": "Катакомбы некроманта"
+    },
+    "description": {
+      "translate": "Найти: Катакомбы некроманта"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "in": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:necro_catacombs"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

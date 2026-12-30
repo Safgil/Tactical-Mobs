@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:stick",
+    "minecraft:stick",
+    "minecraft:gold_block",
+    "minecraft:goat_horn",
+    "minecraft:note_block"
+  ],
+  "result": {
+    "id": "minecraft:leather",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "war_drum"
+      },
+      "minecraft:custom_name": {
+        "translate": "Боевой барабан",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ: сила и скорость отряду, 90 с",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

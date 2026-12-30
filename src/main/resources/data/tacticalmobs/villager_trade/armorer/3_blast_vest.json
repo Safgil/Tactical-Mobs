@@ -1,0 +1,39 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 36
+  },
+  "gives": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "blast_vest"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапёрный жилет",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Против взрывов криперов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Пережив взрыв, восстанавливаешься",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:blast_protection": 4,
+        "minecraft:unbreaking": 2
+      }
+    }
+  },
+  "max_uses": 2,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

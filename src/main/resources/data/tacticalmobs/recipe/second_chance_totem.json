@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:totem_of_undying",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:golden_apple",
+    "minecraft:rabbit_foot"
+  ],
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "second_chance_totem"
+      },
+      "minecraft:custom_name": {
+        "translate": "Тотем второго шанса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Спасает один раз и даёт скорость и сопротивление",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:second_chance_totem",
+      "minecraft:death_protection": {
+        "death_effects": [
+          {
+            "type": "minecraft:clear_all_effects"
+          },
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 900
+              },
+              {
+                "id": "minecraft:absorption",
+                "amplifier": 1,
+                "duration": 100
+              },
+              {
+                "id": "minecraft:fire_resistance",
+                "amplifier": 0,
+                "duration": 800
+              },
+              {
+                "id": "minecraft:speed",
+                "amplifier": 1,
+                "duration": 300
+              },
+              {
+                "id": "minecraft:resistance",
+                "amplifier": 1,
+                "duration": 200
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

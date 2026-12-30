@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "Никого не осталось"
+    },
+    "description": {
+      "translate": "Победить всех пятерых боссов"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "boss": {
+      "trigger": "minecraft:impossible"
+    },
+    "frostlord": {
+      "trigger": "minecraft:impossible"
+    },
+    "chief": {
+      "trigger": "minecraft:impossible"
+    },
+    "matriarch": {
+      "trigger": "minecraft:impossible"
+    },
+    "nightmare": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "tacticalmobs:boss"
+}

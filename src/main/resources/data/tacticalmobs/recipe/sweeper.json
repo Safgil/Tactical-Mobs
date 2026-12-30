@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:feather",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_hoe"
+  ],
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "sweeper"
+      },
+      "minecraft:custom_name": {
+        "translate": "Коса толпы",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Широкий удар",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Убийство даёт рывок скорости",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:sweeping_edge": 3,
+        "minecraft:knockback": 2
+      }
+    }
+  }
+}

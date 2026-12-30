@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_leggings",
+    "tacticalmobs:life_amber",
+    "minecraft:lead",
+    "minecraft:bone",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_armor_leggings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи охотника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "+5%% урона; с 2 частями скорость",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: удар помечает врага: свечение и +15%% урона",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:hunter_armor_leggings",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tacticalmobs:hunter_armor"
+      }
+    }
+  }
+}

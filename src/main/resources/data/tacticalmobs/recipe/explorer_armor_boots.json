@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_boots",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:life_amber",
+    "minecraft:rabbit_foot",
+    "minecraft:sugar",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "explorer_armor_boots"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сапоги исследователя",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "С 2 частями: скорость и ночное зрение",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: спешка, высокий прыжок, быстрое плавание",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:explorer_armor_boots",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tacticalmobs:explorer_armor"
+      }
+    }
+  }
+}

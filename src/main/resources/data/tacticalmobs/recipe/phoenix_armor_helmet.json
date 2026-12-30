@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:netherite_helmet",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:void_core",
+    "minecraft:golden_carrot",
+    "minecraft:golden_carrot",
+    "minecraft:feather"
+  ],
+  "result": {
+    "id": "minecraft:netherite_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "phoenix_armor_helmet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Шлем феникса",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "-10%% урона от огня",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: спасает от смерти (10 мин), поджигает атакующих",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:phoenix_armor_helmet",
+      "minecraft:equippable": {
+        "slot": "head"
+      }
+    }
+  }
+}

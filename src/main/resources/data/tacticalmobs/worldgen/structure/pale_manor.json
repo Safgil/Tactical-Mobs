@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "minecraft:pale_garden",
+    "minecraft:dark_forest"
+  ],
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "start_pool": "tacticalmobs:structures/pale_manor",
+  "size": 1,
+  "max_distance_from_center": 80,
+  "use_expansion_hack": false,
+  "start_height": {
+    "absolute": 0
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "terrain_adaptation": "beard_thin"
+}

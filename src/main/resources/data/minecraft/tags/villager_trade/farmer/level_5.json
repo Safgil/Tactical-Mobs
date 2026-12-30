@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:farmer/5_1",
+    "tacticalmobs:farmer/5_2",
+    "tacticalmobs:farmer/5_3",
+    "tacticalmobs:farmer/5_4",
+    "tacticalmobs:farmer/5_lucky_coin"
+  ]
+}

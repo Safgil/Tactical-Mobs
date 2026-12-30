@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:mace",
+    "minecraft:breeze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:magma_block",
+    "minecraft:magma_block",
+    "minecraft:raw_iron_block"
+  ],
+  "result": {
+    "id": "minecraft:mace",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "meteor_mace"
+      },
+      "minecraft:custom_name": {
+        "translate": "Метеорный молот",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Подбрасывает после удара",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Убийство даёт сопротивление",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:wind_burst": 2,
+        "minecraft:density": 3
+      }
+    }
+  }
+}

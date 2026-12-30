@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "minecraft:wither_rose",
+    "minecraft:wither_skeleton_skull",
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:fermented_spider_eye"
+  ],
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "wither_sting"
+      },
+      "minecraft:custom_name": {
+        "translate": "Жало увядания",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Удар накладывает иссушение",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

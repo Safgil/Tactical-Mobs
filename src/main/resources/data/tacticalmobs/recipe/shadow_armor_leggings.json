@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chainmail_leggings",
+    "tacticalmobs:void_core",
+    "minecraft:echo_shard"
+  ],
+  "result": {
+    "id": "minecraft:chainmail_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "shadow_armor_leggings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи тени",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "С 2 частями: невидимость после убийства",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: удар из невидимости или приседа ×1,5 (8 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:shadow_armor_leggings",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tacticalmobs:shadow_armor"
+      }
+    }
+  }
+}

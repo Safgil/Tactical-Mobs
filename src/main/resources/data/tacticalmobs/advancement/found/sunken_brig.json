@@ -1,0 +1,35 @@
+{
+  "parent": "tacticalmobs:found/tier3",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": {
+      "translate": "Затонувший бриг"
+    },
+    "description": {
+      "translate": "Найти: Затонувший бриг"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "in": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": "tacticalmobs:sunken_brig"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

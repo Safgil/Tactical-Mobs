@@ -1,0 +1,50 @@
+{
+  "structures": [
+    {
+      "structure": "tacticalmobs:ruined_chapel",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:sand_pyramid",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:jungle_temple",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:mason_keep",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:lighthouse",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:frozen_tower",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:crypt",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:sunken_brig",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:clay_ziggurat",
+      "weight": 1
+    },
+    {
+      "structure": "tacticalmobs:old_bridge",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 22,
+    "salt": 745938
+  }
+}

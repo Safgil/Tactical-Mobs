@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:leather_helmet",
+    "minecraft:skeleton_skull",
+    "tacticalmobs:ember_ruby",
+    "tacticalmobs:lunar_shard",
+    "minecraft:spyglass"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "hunter_mask"
+      },
+      "minecraft:custom_name": {
+        "translate": "Маска охотника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Показывает здоровье мобов, на которых смотришь",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:hunter_mask",
+      "minecraft:equippable": {
+        "slot": "head",
+        "equip_sound": "minecraft:item.armor.equip_leather"
+      }
+    }
+  }
+}

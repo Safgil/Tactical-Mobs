@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_leggings",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "minecraft:netherite_scrap"
+  ],
+  "result": {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "void_armor_leggings"
+      },
+      "minecraft:custom_name": {
+        "translate": "Поножи пустоты",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Меньше отбрасывания",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Комплект 4/4: вытаскивает из пустоты (5 мин); удар подбрасывает (6 с)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:void_armor_leggings",
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tacticalmobs:void_armor"
+      }
+    }
+  }
+}

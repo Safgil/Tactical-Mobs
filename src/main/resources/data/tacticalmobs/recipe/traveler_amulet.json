@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:phantom_membrane",
+    "minecraft:phantom_membrane",
+    "minecraft:slime_ball",
+    "minecraft:iron_chain"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "traveler_amulet"
+      },
+      "minecraft:custom_name": {
+        "translate": "Амулет путешественника",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Нет урона от падения, быстрое плавание",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:traveler_amulet",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 24
+  },
+  "gives": {
+    "id": "minecraft:shulker_shell",
+    "count": 2
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "xp": 2
+}

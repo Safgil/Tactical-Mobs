@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:mace",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "tacticalmobs:storm_crystal",
+    "minecraft:lightning_rod",
+    "minecraft:lightning_rod",
+    "minecraft:copper_block",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "minecraft:mace",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "thunder_hammer"
+      },
+      "minecraft:custom_name": {
+        "translate": "Молот грома",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Электрический взрыв",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:thunder_hammer"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "minecraft:string",
+    "minecraft:string",
+    "minecraft:string",
+    "minecraft:fermented_spider_eye",
+    "minecraft:shears"
+  ],
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "spider_cutter"
+      },
+      "minecraft:custom_name": {
+        "translate": "Паукорез",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Против пауков",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Яд тебя не берёт; пауки вязнут",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:bane_of_arthropods": 4,
+        "minecraft:looting": 2
+      }
+    }
+  }
+}

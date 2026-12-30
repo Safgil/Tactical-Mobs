@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tacticalmobs:fisherman/5_1",
+    "tacticalmobs:fisherman/5_2",
+    "tacticalmobs:fisherman/5_3",
+    "tacticalmobs:fisherman/5_4",
+    "tacticalmobs:fisherman/5_sea_amulet"
+  ]
+}

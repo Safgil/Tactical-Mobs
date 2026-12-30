@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:soul_lantern",
+    "tacticalmobs:void_core",
+    "tacticalmobs:frost_sapphire",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "minecraft:bone",
+    "minecraft:bone"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "soul_lantern"
+      },
+      "minecraft:custom_name": {
+        "translate": "Фонарь душ",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Отпугивает слабых",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:soul_lantern",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:part_double",
+    "minecraft:clock",
+    "minecraft:nether_star",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:lunar_shard",
+    "tacticalmobs:void_core",
+    "tacticalmobs:void_core",
+    "minecraft:recovery_compass"
+  ],
+  "result": {
+    "id": "minecraft:popped_chorus_fruit",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "time_sphere"
+      },
+      "minecraft:custom_name": {
+        "translate": "Сфера времени",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Откат здоровья и голода на 10 секунд",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:time_sphere",
+      "minecraft:max_stack_size": 1
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "unique:soul_scythe",
+    "tacticalmobs:void_core",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "minecraft:bone_block",
+    "minecraft:bone_block",
+    "minecraft:wither_rose"
+  ],
+  "result": {
+    "id": "minecraft:iron_hoe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "reaper_scythe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Коса жнеца",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Против нежити",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:reaper_scythe"
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tacticalmobs_crafts_menu_only"
+      ]
+    }
+  ]
+}

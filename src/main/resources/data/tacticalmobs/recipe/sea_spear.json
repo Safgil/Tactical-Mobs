@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:trident",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_crystals",
+    "minecraft:prismarine_shard",
+    "minecraft:prismarine_shard",
+    "minecraft:nautilus_shell"
+  ],
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "sea_spear"
+      },
+      "minecraft:custom_name": {
+        "translate": "Копьё прилива",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Возвращается в руку",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "+40%% урона в воде и под дождём",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:loyalty": 3,
+        "minecraft:impaling": 3
+      }
+    }
+  }
+}

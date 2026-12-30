@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "tacticalmobs:life_amber",
+    "minecraft:pufferfish",
+    "minecraft:spider_eye",
+    "minecraft:spider_eye",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "poison_dagger"
+      },
+      "minecraft:custom_name": {
+        "translate": "Кинжал отравителя",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Яд",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:poison_dagger"
+    }
+  }
+}

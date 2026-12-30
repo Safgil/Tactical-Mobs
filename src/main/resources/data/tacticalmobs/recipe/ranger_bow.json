@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bow",
+    "minecraft:string",
+    "minecraft:string",
+    "minecraft:string",
+    "minecraft:flint",
+    "minecraft:flint",
+    "minecraft:spyglass"
+  ],
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "ranger_bow"
+      },
+      "minecraft:custom_name": {
+        "translate": "Лук следопыта",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Мощный выстрел",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Чем дальше цель, тем больнее (до +30%%)",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:power": 4,
+        "minecraft:punch": 1
+      }
+    }
+  }
+}

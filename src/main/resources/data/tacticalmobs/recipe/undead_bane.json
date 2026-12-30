@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_sword",
+    "minecraft:bone_block",
+    "minecraft:bone_block",
+    "minecraft:gold_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:glowstone"
+  ],
+  "result": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "undead_bane"
+      },
+      "minecraft:custom_name": {
+        "translate": "Гроза нежити",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Сильна против мертвецов",
+          "italic": false,
+          "color": "gray"
+        },
+        {
+          "translate": "Убийство нежити лечит сердце",
+          "italic": false,
+          "color": "gold"
+        }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:smite": 4,
+        "minecraft:unbreaking": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:golden_pickaxe",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:life_amber",
+    "tacticalmobs:storm_crystal",
+    "minecraft:rabbit_foot",
+    "minecraft:raw_gold_block"
+  ],
+  "result": {
+    "id": "minecraft:golden_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "golden_luck_pickaxe"
+      },
+      "minecraft:custom_name": {
+        "translate": "Золотая кирка удачи",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "Шанс доп. минерала",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "tacticalmobs:golden_luck_pickaxe"
+    }
+  }
+}

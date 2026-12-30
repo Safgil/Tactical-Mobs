@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:brick",
+    "minecraft:brick",
+    "minecraft:iron_block",
+    "minecraft:iron_block",
+    "minecraft:golden_apple",
+    "minecraft:diamond",
+    "minecraft:honeycomb",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "minecraft:brick",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "tm_unique": "heart_kit"
+      },
+      "minecraft:custom_name": {
+        "translate": "Ремонтный набор сердца",
+        "italic": false,
+        "color": "light_purple"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "ПКМ во время осады: +50 HP сердцу",
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}
